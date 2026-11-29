@@ -387,5 +387,164 @@
    "Four printed lines; lines 1 and 3 end with a hyphen; internal hyphens printed in line 1."
   ],
   "footnotes": []
+ },
+ {
+  "n": 26,
+  "printed_number": "२५",
+  "kind": "verse",
+  "deva": "एवं कामकलात्मा त्रिबिन्दुतत्त्वस्वरूपवर्णमयी । सेयं त्रिकोणरूपं याता त्रिगुणस्वरूपिणी माता ॥ २५ ॥",
+  "scan_page": [
+   35
+  ],
+  "printed_page": "28",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines between rules. The commentary before it closes with the joint marker ॥ २३ ॥ २४ ॥."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 27,
+  "printed_number": null,
+  "kind": "other",
+  "deva": "एका परा..................",
+  "scan_page": [
+   35
+  ],
+  "printed_page": "28",
+  "uncertain": [
+   "Number of dots: 18 counted by a column scan of crop b_frag_eka_para; the exact count is not significant."
+  ],
+  "notes": [
+   "Unnumbered fragment in root-verse type, one line, printed after verse 25 and its closing rule, immediately before the commentary on verse 25 begins. A row of dots follows परा, marking lost text. Dots given as full stops, no space before them."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 28,
+  "printed_number": null,
+  "kind": "other",
+  "deva": "............तदन्या वामादिव्यष्टिमात्रसृष्ट्यात्मा । तेन नवात्मा जाता माता........................ ॥",
+  "scan_page": [
+   36,
+   37
+  ],
+  "printed_page": "29-30",
+  "uncertain": [
+   "Dot counts: 12 before तदन्या (crop b_frag_tadanya_l1), 24 after माता (crop b_frag_tena), counted by column scan; exact counts not significant."
+  ],
+  "notes": [
+   "Unnumbered fragment in root-verse type, four lines across a page break: two lines at the foot of printed p. 29 (scan 36), after a rule, beginning with a row of dots and ending with a daṇḍa; two lines at the head of printed p. 30 (scan 37), ending with a row of dots, a space and ॥ with no number. No commentary intervenes, so given as one record. Commentary on printed pp. 28-29 separates it from the fragment एका परा... (previous record); commentary on p. 30 separates it from verse 26.",
+   "Second word read at 400 dpi (crop b_frag_tadanya): वामादिव्यष्टिमात्रसृष्ट्यात्मा."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 29,
+  "printed_number": "२६",
+  "kind": "verse",
+  "deva": "..सा मध्यमाभिधानाभ्याम् ॥ २६ ॥",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "31",
+  "uncertain": [],
+  "notes": [
+   "Only one line printed for verse 26, at the head of printed p. 31 (scan 38), beginning with two dots (marking lost text; crop b_v26_dots_zoom). Number printed ॥२६॥ without inner spaces."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 30,
+  "printed_number": "२७",
+  "kind": "verse",
+  "deva": "द्विविधा मध्यमा सा सूक्ष्म-स्थूलाकृतिः स्थिता सूक्ष्मा । नवनादयमी स्थूला नववर्णात्मा च भूतलिप्याख्या ॥ २७ ॥",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "31",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines; internal hyphen in सूक्ष्म-स्थूलाकृतिः.",
+   "sic: नवनादयमी as printed (letters य then मी; read at 400 dpi, crop b_v27_l3_zoom); not corrected."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 31,
+  "printed_number": "२८",
+  "kind": "verse",
+  "deva": "आद्या कारणमन्या कार्यं त्वनयोर्यतस्ततो हेतोः । सैवेयं नहि भेद-स्तादात्म्यं हेतुहेतुमदभीष्टम् ॥ २८ ॥",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "31",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines; line 3 ends with a hyphen. Crop b_v26_v28 (400 dpi) covers verses 26-28."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 32,
+  "printed_number": "२९",
+  "kind": "verse",
+  "deva": "श-ष-स-पवर्गमयं तद्वसुकोणं मध्यकोणविस्तारः । नवकोणं मध्यं चे-त्यस्मिंश्चिद्दीपदीपिके दशके ॥ २९ ॥",
+  "scan_page": [
+   40
+  ],
+  "printed_page": "33",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines; internal hyphens in line 1; line 3 ends with a hyphen (चे-). Checked at 400 dpi (crop b_v29)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 33,
+  "printed_number": "३०",
+  "kind": "verse",
+  "deva": "तच्छायाद्वितयमिदं दशारचक्रद्वयात्मना विततम् । त-ट-च-कवर्गचतुष्टय-विलसनविस्पष्टकोणविस्तारम् ॥ ३० ॥",
+  "scan_page": [
+   40,
+   41
+  ],
+  "printed_page": "33-34",
+  "uncertain": [],
+  "notes": [
+   "Interrupted by commentary. First half (two lines ending with a daṇḍa, unnumbered) at the foot of printed p. 33 (scan 40, crop b_v30_p33), after the commentary on verse 29 has closed with ॥ २९ ॥. Commentary on this half follows at the head of printed p. 34 (ending 'इति ॥'). Second half (two lines with the number ॥३०॥) on printed p. 34 (scan 41, crop b_v30_p34). Given as one record (one āryā, one number)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 34,
+  "printed_number": "३१",
+  "kind": "verse",
+  "deva": "एतच्चतुष्कप्रभया समुपेतं दशारपरिणामः । आदिस्वरचतुर्दश-वर्णमयाश्रं चतुर्दशारमभूत् ॥ ३१ ॥",
+  "scan_page": [
+   41,
+   42
+  ],
+  "printed_page": "34-35",
+  "uncertain": [],
+  "notes": [
+   "Interrupted by commentary. First half (two lines ending with a daṇḍa, unnumbered) on printed p. 34 (scan 41, crop b_v31_p34), after the commentary on verse 30 closes with ॥ ३० ॥; its commentary runs on to printed p. 35 (ending 'इति ॥'). Second half (two lines with the number) on printed p. 35 (scan 42, crop b_v31_p35). Given as one record."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 35,
+  "printed_number": "३२",
+  "kind": "verse",
+  "deva": "परया पश्यन्त्यापि च मध्यमया स्थूलवर्णरूपिण्या । आभिरेकोनपञ्चा-शदक्षरात्मा वैखरी जाता ॥ ३२ ॥",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "35",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines at the foot of the page; line 3 ends with a hyphen."
+  ],
+  "footnotes": []
  }
 ]
