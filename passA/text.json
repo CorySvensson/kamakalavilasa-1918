@@ -171,5 +171,118 @@
    "Line 1 ends with a line-end hyphen (बिन्दो-); the hyphens in गगनानिल-वह्नि-वारि-भूमिजनिः are printed compound separators, kept."
   ],
   "footnotes": []
+ },
+ {
+  "n": 12,
+  "printed_number": "११",
+  "kind": "verse",
+  "deva": "बिन्दुद्वितयं यद्वद् भेदविहीनं परस्परं तद्वत् । विद्यादेवतयोरपि न भेदलेशोऽस्ति वेद्यवेदकयोः ॥ ११ ॥",
+  "scan_page": [
+   22
+  ],
+  "printed_page": "१५",
+  "uncertain": [
+   "द्वितयं, यद्वद्: lower member of the conjunct read as व (plain loop, no inner diagonal such as the ब of बिन्दु beside it shows); crop v11_dvitaya.png."
+  ],
+  "notes": [
+   "Four printed lines, 2 and 4 indented; यद्वद् and तद्वत् printed with virāma."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 13,
+  "printed_number": "१२",
+  "kind": "verse",
+  "deva": "वागर्थौ नित्ययुक्तौ परस्परं शक्तिशिवमयावेतौ । सृष्टिस्थितिलयभेदौ त्रिधा विभक्तौ त्रिबीजरूपेण ॥ १२ ॥",
+  "scan_page": [
+   22
+  ],
+  "printed_page": "१५",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, 2 and 4 indented."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 14,
+  "printed_number": "१३",
+  "kind": "verse",
+  "deva": "माता मानं मेयं बिन्दुत्रयं भिन्नबीजरूपाणि । धामत्रय-पीठत्रय-शक्तित्रयभेदभावितान्यपि च ॥ १३ ॥",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "१७",
+  "uncertain": [],
+  "notes": [
+   "Line 3 'धामत्रय-पीठत्रय-' has a printed compound hyphen inside and a line-end hyphen; both kept."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 15,
+  "printed_number": "१४",
+  "kind": "verse",
+  "deva": "तेषु क्रमेण लिङ्ग-त्रयं तद्वच्च मातृकात्रितयम् । इत्थं त्रितयपुरीया तुरीयपीठा च भेदिनी विद्या ॥ १४ ॥",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "१७",
+  "uncertain": [
+   "तेषु: read ष (inner stroke), not प; crop v14_teshu_tadvacca.png."
+  ],
+  "notes": [
+   "Line 1 ends with a line-end hyphen (लिङ्ग-)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 16,
+  "printed_number": "१५",
+  "kind": "verse",
+  "deva": "शब्द-स्पर्शौ रूपं रस-गन्धौ चेति भूतसूक्ष्माणि । व्यापकमाद्यं व्याप्यं तूत्तरमेव क्रमेण पञ्चदश ॥ १५ ॥",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "१८",
+  "uncertain": [],
+  "notes": [
+   "Printed compound hyphens in शब्द-स्पर्शौ and रस-गन्धौ kept."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 17,
+  "printed_number": "१६",
+  "kind": "verse",
+  "deva": "पञ्चदशाक्षररूपा नित्या चैषा हि भौतिकाभिमता । नित्याः शब्दादिगुण-प्रभेदभिन्नास्तथानया व्याप्ताः ॥ १६ ॥",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "१८",
+  "uncertain": [],
+  "notes": [
+   "Line 3 ends with a line-end hyphen (शब्दादिगुण-)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 18,
+  "printed_number": "१७",
+  "kind": "verse",
+  "deva": "नित्यास्तिथ्याकारा-स्तिथयश्च शिवशक्तिसमरसाकाराः । दिवसनिशामध्यस्ताः श्रीवर्णास्तेऽपि तद्द्वयीरूपाः ॥ १७ ॥",
+  "scan_page": [
+   25,
+   26
+  ],
+  "printed_page": "१८-१९",
+  "uncertain": [
+   "मध्यस्ताः: the conjunct after म read as ध्य (half-ध with its top-left hook, then य); alternative य्य (मय्यस्ताः). Crops v17_madhya_dvayi.png, v17_madhya_800dpi.png.",
+   "तद्द्वयीरूपाः: the stacked conjunct read as द over द्व (lower member has a loop and a tail, unlike the plain द्व of तद्वच्च in verse 14); alternative तद्वयी. Crop v17_dvayi_800dpi.png."
+  ],
+  "notes": [
+   "Split across a page turn: first half (two lines) at the foot of scan p.25 (printed 18), second half with number at the head of scan p.26 (printed 19); one record. Line 1 ends with a line-end hyphen (नित्यास्तिथ्याकारा-)."
+  ],
+  "footnotes": []
  }
 ]
