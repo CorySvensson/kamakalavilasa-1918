@@ -399,5 +399,101 @@
    "एकादशात्म printed without a final consonant or visarga (crop v24_dvayam_ekadashatma.png); recorded as printed."
   ],
   "footnotes": []
+ },
+ {
+  "n": 26,
+  "printed_number": "२५",
+  "kind": "verse",
+  "deva": "एवं कामकलात्मा त्रिबिन्दुतत्त्वस्वरूपवर्णमयी । सेयं त्रिकोणरूपं याता त्रिगुणस्वरूपिणी माता ॥ २५ ॥",
+  "scan_page": [
+   35
+  ],
+  "printed_page": "२८",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, 2 and 4 indented."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 27,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "एका परा................",
+  "scan_page": [
+   35
+  ],
+  "printed_page": "२८",
+  "uncertain": [],
+  "notes": [
+   "Unnumbered fragment in root-verse type, alone on one line between a rule and the commentary: the two words followed by a printed row of 16 dots (counted on crop v26a_eka_para_dots.png) marking a gap in the text. Dots transcribed as full stops, one per printed dot.",
+   "First of three lacunose root-verse pieces printed before the large-type line numbered २६ (records 27-29)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 28,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "............तदन्या वामादिव्यष्टिमात्रसृष्ट्यात्मा । तेन नवात्मा जाता माता........................ ॥",
+  "scan_page": [
+   36,
+   37
+  ],
+  "printed_page": "२९-३०",
+  "uncertain": [],
+  "notes": [
+   "Unnumbered lacunose half-verse pair in root-verse type. First half at the foot of scan p.36 (printed 29): a row of 12 printed dots, then तदन्या, next line वामादिव्यष्टिमात्रसृष्ट्यात्मा । (crop v26b_tadanya_dots.png). Second half at the head of scan p.37 (printed 30), across the page turn with no commentary between: तेन नवात्मा जाता / माता followed by 24 printed dots, a gap, and ॥ with no number (crop v26c_mata_dots.png). Dots transcribed one full stop per printed dot.",
+   "The commentary following this piece on scan p.37 closes with '॥ २६ ॥'."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 29,
+  "printed_number": "२६",
+  "kind": "verse",
+  "deva": "..सा मध्यमाभिधानाभ्याम् ॥ २६ ॥",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "३१",
+  "uncertain": [],
+  "notes": [
+   "A single line in root-verse type at the head of scan p.38 (printed 31), opening with two printed dots (lacuna), then सा मध्यमाभिधानाभ्याम् and the number २६; rule below. Crop v26d_sa_madhyama.png. This is the only large-type line carrying the number २६; it is preceded (after a rule) by the commentary's introduction at the foot of scan p.37."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 30,
+  "printed_number": "२७",
+  "kind": "verse",
+  "deva": "द्विविधा मध्यमा सा सूक्ष्म-स्थूलाकृतिः स्थिता सूक्ष्मा । नवनादयमी स्थूला नववर्णात्मा च भूतलिप्याख्या ॥ २७ ॥",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "३१",
+  "uncertain": [
+   "द्विविधा: lower member read as व (plain loop); crop v27_dvividha.png."
+  ],
+  "notes": [
+   "sic: नवनादयमी (letters य and म transposed against the expected नवनादमयी, which the commentary on the same page quotes); recorded as printed. Crop v27_navanadamayi.png.",
+   "Printed compound hyphen in सूक्ष्म-स्थूलाकृतिः kept."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 31,
+  "printed_number": "२८",
+  "kind": "verse",
+  "deva": "आद्या कारणमन्या कार्यं त्वनयोर्यतस्ततो हेतोः । सैवेयं नहि भेद-स्तादात्म्यं हेतुहेतुमदभीष्टम् ॥ २८ ॥",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "३१",
+  "uncertain": [],
+  "notes": [
+   "Line 3 ends with a line-end hyphen (भेद-). हेतुहेतुमदभीष्टम् printed with full द before भी (crop v28_hetuhetumad.png)."
+  ],
+  "footnotes": []
  }
 ]
