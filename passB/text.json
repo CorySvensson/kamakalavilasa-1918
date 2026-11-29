@@ -863,7 +863,8 @@
   ],
   "notes": [
    "Scan order note: scan p. 56 is printed p. 62 (editor's closing page), scan 57 is blank, scan 58 repeats printed p. 49 (same as scan 55), and printed pp. 50-51 follow on scans 59-60. Verse 52 is on scan 59 (printed 50).",
-   "Four printed lines (crop b_p50_part0); lines 1 and 3 end with a hyphen."
+   "Four printed lines (crop b_p50_part0); lines 1 and 3 end with a hyphen.",
+   "sic (provisional): स्वांशाञ्जेष्ठ as printed, without a visible य; see uncertain."
   ],
   "footnotes": []
  },
@@ -894,6 +895,38 @@
   "uncertain": [],
   "notes": [
    "Four printed lines (crop b_p50_part2); lines 1 and 3 end with a hyphen. Avagraha printed in विलासोऽयम्."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 58,
+  "printed_number": "५५",
+  "kind": "verse",
+  "deva": "चित्तान्तरङ्गचपल-तृष्णासलिलप्रपञ्चवाराशेः । यदनुग्रहेण तीर्ण-स्तस्मै श्रीनाथनाविकाय नमः ॥ ५५ ॥",
+  "scan_page": [
+   59,
+   60
+  ],
+  "printed_page": "50-51",
+  "uncertain": [],
+  "notes": [
+   "Split across pages: first half (two lines ending with a daṇḍa) at the foot of printed p. 50 (scan 59, crop b_p50_part3), second half (two lines with the number) at the head of printed p. 51 (scan 60, crop b_v55_colophon). No commentary intervenes. Lines 1 and 3 end with a hyphen.",
+   "After the verse and a rule, scan 60 prints three full-width rows of dots (in the commentary measure, marking lost commentary on verse 55); not transcribed as they are not in root type. A library stamp overprints the top margin of scan 60 (not touching the text)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 59,
+  "printed_number": null,
+  "kind": "colophon",
+  "deva": "इति श्रीपुण्यानन्दयतिविरचितः कामकलाविलासः समाप्तः ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "51",
+  "uncertain": [],
+  "notes": [
+   "One line in small type between two rules after the dotted rows (crop b_colophon). Omitted: the editor's closing verses that follow on scan 60 (numbered ॥ १ ॥, ॥ २ ॥) and continue on printed p. 62 (scan 61, also present out of order as scan 56; verse ॥ ३ ॥, '॥ तिलकम् ॥', 'श्रीशिवार्पणमस्तु ॥' and 'शुभमस्तु साधकपाठकश्रोतॄणाम् ॥')."
   ],
   "footnotes": []
  }
