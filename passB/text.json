@@ -685,5 +685,38 @@
    "Four printed lines (crop b_v41). Number printed ॥४१॥."
   ],
   "footnotes": []
+ },
+ {
+  "n": 45,
+  "printed_number": "४२",
+  "kind": "verse",
+  "deva": "तद्बाह्यपङ्क्तिकोणेषु योगिन्यः सर्वसिद्धिदाः पूर्वाः । देवीधीकर्मेन्द्रिय-विषयमय्यो विशदवेशभूषाढ्याः ॥ ४२ ॥",
+  "scan_page": [
+   50
+  ],
+  "printed_page": "44",
+  "uncertain": [
+   "तद्बाह्य: stacked conjunct read द्ब (lower member closed like ब); alternative द्व (तद्वाह्य); small type makes the inner stroke hard to see (crop b_v42_tadbahya_zoom).",
+   "मय्यो in विषयमय्यो: read य्य; alternative ध्य (मध्यो) (crop b_v42_l4)."
+  ],
+  "notes": [
+   "Four printed lines at the head of the page (crop b_v42); line 3 ends with a hyphen. Number printed ॥४२॥."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 46,
+  "printed_number": "४३",
+  "kind": "verse",
+  "deva": "भुवनारचक्रभवना देवीमनुकरणविवरणस्फुरणाः । संध्यासवर्णवसनाः संचिन्त्याः संप्रदाययोगिन्यः ॥ ४३ ॥",
+  "scan_page": [
+   50
+  ],
+  "printed_page": "44",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines at the foot of the page (crops b_v43_l1, b_v43)."
+  ],
+  "footnotes": []
  }
 ]
