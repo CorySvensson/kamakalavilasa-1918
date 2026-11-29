@@ -815,5 +815,86 @@
    "Four printed lines (crops b_v49, b_v49_l4). Avagraha printed in योऽस्याः."
   ],
   "footnotes": []
+ },
+ {
+  "n": 53,
+  "printed_number": "५०",
+  "kind": "verse",
+  "deva": "परमानन्दानुभवः परमगुरुनिर्विशेषबिन्द्वात्मा । स पुनः क्रमेणाभिन्नः कामेशत्वं ययौ चिद्विमर्शरूपम् ॥ ५० ॥",
+  "scan_page": [
+   55
+  ],
+  "printed_page": "49",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines (crops b_v50, b_v50_l4). Number printed ॥५०॥ directly after the word, no space; normalised to ' ॥ ५० ॥'."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 54,
+  "printed_number": "५१",
+  "kind": "verse",
+  "deva": "आसीनः श्रीपीठे कृतयुगकाले गुरुः शिवो विद्याम् । तस्यै ददौ स्वशक्त्यै कामेश्वर्यै विमर्शरूपिण्यै ॥ ५१ ॥",
+  "scan_page": [
+   55
+  ],
+  "printed_page": "49",
+  "uncertain": [
+   "कामेश्वर्यै: the two ai-strokes stand somewhat left, over श्व, with the reph over य; read as र्यै on य (no anusvāra seen) (crop b_v51_kamesvaryai_zoom)."
+  ],
+  "notes": [
+   "Four printed lines at the foot of the page (crops b_v51, b_v51_l4). A row-of-dots lacuna is printed in the commentary on verse 50 (not transcribed); the root verses themselves are complete. A signature mark '4' stands at the bottom left of the page (not transcribed)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 55,
+  "printed_number": "५२",
+  "kind": "verse",
+  "deva": "सापीशा मित्रेश-मुख्यान्स्वांशाञ्जेष्ठमध्यमालाख्यान् । चित्प्राणविषयरूपां-स्त्रेतादियुगादिकारणत्रिगुरून् ॥ ५२ ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "50",
+  "uncertain": [
+   "ञ्जे in स्वांशाञ्जेष्ठ: a stacked ञ over ज with the e-stroke; no separate य is visible, so read ञ्जे (sic, for ञ्ज्ये); alternative that the य is fused into the glyph (ञ्ज्ये); the glyph is unlike the ज्ञ of सर्वज्ञा in verse 41 (crops b_v52_jyestha_zoom, b_v52_vs_v41_jna).",
+   "स्त्रे at the start of line 4: स with a subscript त्र and the e-stroke, read स्त्रे (completing रूपां-स्त्रेतादि); alternative श्वे (crop b_v52_l4_first_zoom)."
+  ],
+  "notes": [
+   "Scan order note: scan p. 56 is printed p. 62 (editor's closing page), scan 57 is blank, scan 58 repeats printed p. 49 (same as scan 55), and printed pp. 50-51 follow on scans 59-60. Verse 52 is on scan 59 (printed 50).",
+   "Four printed lines (crop b_p50_part0); lines 1 and 3 end with a hyphen."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 56,
+  "printed_number": "५३",
+  "kind": "verse",
+  "deva": "बीजत्रितयाधिपतीन् परीक्ष्य विद्यां प्रकाशयामास । एतैरोघत्रितयम् अनुग्रहीतुं गुरुक्रमो गदितः ॥ ५३ ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "50",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines (crop b_p50_part1). Lines 1 and 3 end with a virāma consonant and no hyphen; joined with a space. Initial ब checked (crop b_v53_bija_zoom)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 57,
+  "printed_number": "५४",
+  "kind": "verse",
+  "deva": "उदितः पुण्यानन्दा-दिति कामकलाङ्गनाविलासोऽयम् । परमशिवभुजङ्गपाशा-कर्षितचित्ताय कल्पते नित्यम् ॥ ५४ ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "50",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines (crop b_p50_part2); lines 1 and 3 end with a hyphen. Avagraha printed in विलासोऽयम्."
+  ],
+  "footnotes": []
  }
 ]
