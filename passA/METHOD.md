@@ -10,7 +10,7 @@
 - Scan pp. 1-8: covers, title pages, preface and imprint (editor's matter, not transcribed).
 - Scan p. 9 (printed 1, unnumbered): invocation, the title heading, the commentator's opening verse, verse 1.
 - Scan pp. 10-55 and 58-60: text (root verses in large type, commentary in small type). Scan p. 20 is a photograph of an open two-page spread (printed pp. 12-13).
-- Printed page 37 is missing from the scan: scan p. 43 is printed 36 and scan p. 44 is printed 38. Lost with it: the second half of verse 34, its number, and the commentary on it.
+- Printed page 37 is missing from the scan: scan p. 43 is printed 36 and scan p. 44 is printed 38. Lost with it: the second half of verse 34, its number, and the commentary on it. (Supplied after the pass by amendment 1 from `source/supplement_printed_p37.pdf`; see decision log.)
 - Printed page 49 is photographed twice (scan pp. 55 and 58); both images were read and agree.
 - Scan p. 60 (printed 51): end of verse 55, three rows of dots, the colophon, the editor's closing verses 1-2. Printed p. 52 (editor's verse 3, ॥ तिलकम् ॥, benedictions, library stamp) is photographed twice, as scan pp. 56 and 61; scan pp. 57 and 62 are the same blank leaf twice.
 
@@ -31,6 +31,7 @@
 - Verse 17 (मय्यस्ताः) was first read ध्य; after comparing the same type's ध्य (मध्यं, verse 22; षोडशारमध्यास्ते, verse 45) with य्य (विषयमय्यो, verse 42; संविन्मय्यः, verse 46) it was revised to य्य (crop cmp_dhya_yya_800dpi.png). The revision was committed openly in the verses 41-44 commit.
 - Verse 47 footnote: text given in full in the record's footnotes because it is marked on the root verse.
 - Commentary, running heads, page numbers, the editor's preface and title matter, the commentator's opening verse, the invocation above the heading, the editor's closing verses and the benedictions are omitted by scope (noted in records 1 and 59).
+- 2026-11-29 (amendment 1, after the pass A close): verse 34 completed. Second half read by eye from `source/supplement_printed_p37.pdf` (single page, printed 37; SHA-256 checked against `source/SHA256.txt`), rendered with pdftoppm -r 300 -gray, with 400/600 dpi crops `passA/crops/supp_p37_*.png`. Record n 37 now carries printed_number ३४. The supplement page is a different copy and digitisation (1-bit 600 ppi CCITT) of the same setting: heavier, blotchy strokes and specks; one speck between या and दि listed as uncertain. Used only for printed p.37.
 
 ## What went wrong
 - An early attempt at a 400 dpi crop used coordinates guessed from a reduced view and missed the line; fixed by writing `tools/crop_a.sh`, which scales 300 dpi coordinates to 400 dpi.
@@ -41,8 +42,8 @@
 
 ## Totals
 - Units: 59 (1 heading, 57 verse records, 1 colophon).
-- Numbered verses: 54 distinct printed numbers, १-५५ with ३४ absent (its first half is an unnumbered record, n 37); plus 3 unnumbered lacunose pieces before २६ (n 27, 28; n 29 carries २६).
-- Uncertain entries: 18. Sic notes: 3 (verse 27 नवनादयमी; verse 33 mid-verse ॥; verse 46 number in single daṇḍas).
+- Numbered verses: 55 distinct printed numbers, १-५५ with no gap or duplicate (३४ completed from the supplement page, amendment 1); plus 2 unnumbered lacunose pieces before २६ (n 27, 28; n 29 carries २६).
+- Uncertain entries: 19. Sic notes: 3 (verse 27 नवनादयमी; verse 33 mid-verse ॥; verse 46 number in single daṇḍas).
 - Footnotes: 1 (verse 47).
-- Crops kept: 61 files in passA/crops/.
+- Crops kept: 64 files in passA/crops/ (3 from the supplement page).
 - End time (UTC): 2026-11-29 22:12 (final commit).

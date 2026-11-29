@@ -580,16 +580,21 @@
  },
  {
   "n": 37,
-  "printed_number": null,
+  "printed_number": "३४",
   "kind": "verse",
-  "deva": "बिन्दुत्रयमयतेज-स्त्रितयविकारं च तानि वृत्तानि ।",
+  "deva": "बिन्दुत्रयमयतेज-स्त्रितयविकारं च तानि वृत्तानि । भूबिम्बत्रयमेतत् पश्यन्त्यादित्रिमातृविश्रान्ति ॥ ३४ ॥",
   "scan_page": [
    43
   ],
-  "printed_page": "३६",
-  "uncertain": [],
+  "printed_page": "३६-३७",
+  "uncertain": [
+   "पश्यन्त्यादि (supplement page): small specks of ink sit between या and दि at mid-height, looking like a colon or broken daṇḍa; read as print noise (the bilevel image exaggerates specks), not punctuation. Crop supp_p37_pashyantyadi_600dpi.png."
+  ],
   "notes": [
-   "First half only (two lines ending with daṇḍa) at the foot of scan p.43 (printed 36); evidently the first half of verse ३४. The scan has no printed page 37: scan p.43 is printed 36 and scan p.44 is printed 38 (both even-page running heads checked), so the second half of this verse, its number, and the commentary on it are not in the scan. Line 1 ends with a line-end hyphen (तेज-)."
+   "First half (two lines ending with daṇḍa) at the foot of scan p.43 (printed 36); line 1 ends with a line-end hyphen (तेज-).",
+   "Second half (two lines with the number) from source/supplement_printed_p37.pdf (single page, printed 37, head of page; amendment 1), the only input used for that page. The main scan lacks printed p.37. Line 3 ends with एतत् printed with virāma; kept as a separate word.",
+   "बिम्ब: both labials read as ब (inner diagonal visible) on crop supp_p37_bhubimba_600dpi.png. Crop supp_p37_v34b.png shows both lines.",
+   "Supplement page vs main scan: the same type and setting (identical running head 'श्रीमत्पुण्यानन्दाचार्यविरचितः' and page number ३७, same large root-verse type, rule and small commentary type), but a different copy and a different digitisation: a 1-bit (black/white) 600 ppi CCITT image instead of a 241 ppi colour JPEG photograph. Strokes are heavier and slightly blotchy with ragged edges and isolated specks; fine detail (virāma, ṛ-hook) is legible but thickened. No damage or loss in the verse lines."
   ],
   "footnotes": []
  },
