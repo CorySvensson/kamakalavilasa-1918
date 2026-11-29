@@ -284,5 +284,120 @@
    "Split across a page turn: first half (two lines) at the foot of scan p.25 (printed 18), second half with number at the head of scan p.26 (printed 19); one record. Line 1 ends with a line-end hyphen (नित्यास्तिथ्याकारा-)."
   ],
   "footnotes": []
+ },
+ {
+  "n": 19,
+  "printed_number": "१८",
+  "kind": "verse",
+  "deva": "स्वर-व्यञ्जन-बिन्दुत्रय-समष्टिभेदैर्विभाविताकारा । षट्त्रिंशत्तत्त्वात्मा तत्त्वातीता च केवला विद्या ॥ १८ ॥",
+  "scan_page": [
+   27,
+   28
+  ],
+  "printed_page": "२०-२१",
+  "uncertain": [
+   "समष्टि: an ink dot stands above the top of the i-stroke after म (could be mistaken for an anusvāra, समंष्टि); read as a speck. Crop v18_samashti.png."
+  ],
+  "notes": [
+   "Split across a page turn: first half (two lines) at the foot of scan p.27 (printed 20), second half at the head of scan p.28 (printed 21); one record.",
+   "Line 1 'स्वर-व्यञ्जन-बिन्दुत्रय-' has printed compound hyphens and a line-end hyphen; kept.",
+   "षट्त्रिंशत्तत्त्वात्मा and तत्त्वातीता: the त्त्व ligature checked at 800 dpi (crop v18_tattva_800dpi.png; v18_shattrimshat.png)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 20,
+  "printed_number": "१९",
+  "kind": "verse",
+  "deva": "विद्यापि तादृगात्मा सूक्ष्मा सा त्रिपुरसुन्दरी देवी । विद्यावेद्यात्मकयो-रत्यन्ताभेदमामनन्त्यार्याः ॥ १९ ॥",
+  "scan_page": [
+   28
+  ],
+  "printed_page": "२१",
+  "uncertain": [],
+  "notes": [
+   "Line 3 ends with a line-end hyphen (विद्यावेद्यात्मकयो-)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 21,
+  "printed_number": "२०",
+  "kind": "verse",
+  "deva": "या सान्तरोहरूपा परा महेशी त्रिभाविता सैव । स्पष्टा पश्यन्त्यादि-त्रिमातृकात्मा चक्रतां याता ॥ २० ॥",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "२३",
+  "uncertain": [],
+  "notes": [
+   "Line 3 ends with a line-end hyphen (पश्यन्त्यादि-)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 22,
+  "printed_number": "२१",
+  "kind": "verse",
+  "deva": "चक्रस्यापि महेश्या न भेदलेशोऽपि भाव्यते विबुधैः । अनयोः सूक्ष्माकारा परैव स्थूलयोश्च न कापि भिदा ॥ २१ ॥",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "२३",
+  "uncertain": [],
+  "notes": [
+   "विबुधैः: ब confirmed (inner diagonal), crop v21_vibudhaih.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 23,
+  "printed_number": "२२",
+  "kind": "verse",
+  "deva": "मध्यं चक्रस्य स्यात् परामयं बिन्दुतत्त्वमेवेदम् । उच्छूनं तच्च यदा त्रिकोणरूपेण परिणतं स्पष्टम् ॥ २२ ॥",
+  "scan_page": [
+   32
+  ],
+  "printed_page": "२५",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, 2 and 4 indented; स्यात् printed with virāma."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 24,
+  "printed_number": "२३",
+  "kind": "verse",
+  "deva": "एतत्पश्यन्त्यादि-त्रितयनिदानं त्रिबीजरूपं च । वामा ज्येष्ठा रौद्री चाम्बिका चानुत्तरांशभूताः स्युः ॥ २३ ॥",
+  "scan_page": [
+   32,
+   34
+  ],
+  "printed_page": "२५, २७",
+  "uncertain": [],
+  "notes": [
+   "Printed in two places: the first half (two lines, ending with daṇḍa, between rules) at the foot of scan p.32 (printed 25); then a full page of commentary (scan p.33, printed 26, ending with the commentary's '॥ २२ ॥'); the second half with the number at the head of scan p.34 (printed 27). Given as one record.",
+   "Line 1 ends with a line-end hyphen (पश्यन्त्यादि-)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 25,
+  "printed_number": "२४",
+  "kind": "verse",
+  "deva": "इच्छा-ज्ञान-क्रिया-शान्ताश्चैतास्तथोत्तरावयवाः । व्यस्ताव्यस्तं तदर्ण-द्वयमिदमेकादशात्म पश्यन्ती ॥ २४ ॥",
+  "scan_page": [
+   34
+  ],
+  "printed_page": "२७",
+  "uncertain": [
+   "द्वयमिदम्: lower member of the conjunct read as व (plain loop); crop v24_dvayam_ekadashatma.png."
+  ],
+  "notes": [
+   "Line 1 'इच्छा-ज्ञान-क्रिया-' has printed compound hyphens and a line-end hyphen; line 3 ends with a line-end hyphen (तदर्ण-).",
+   "एकादशात्म printed without a final consonant or visarga (crop v24_dvayam_ekadashatma.png); recorded as printed."
+  ],
+  "footnotes": []
  }
 ]
