@@ -653,5 +653,36 @@
    "Line 1 ends with a line-end hyphen (चाप-). कृशानु checked on crop v38_krshanu.png; पञ्चकाञ्चित on v38_pancaka.png."
   ],
   "footnotes": []
+ },
+ {
+  "n": 42,
+  "printed_number": "३९",
+  "kind": "verse",
+  "deva": "तन्मिथुनं गुणभेदाद्-आस्ते बिन्दुत्रयात्मके त्र्यश्रे । कामेश्वरिमित्रेश्वरि-प्रमुखद्वन्द्वत्रयात्मना विततम् ॥ ३९ ॥",
+  "scan_page": [
+   47
+  ],
+  "printed_page": "४१",
+  "uncertain": [],
+  "notes": [
+   "Line 1 ends 'गुणभेदाद्-' with virāma AND a hyphen; per convention the hyphen is kept and joined directly to the next line's first letter (आस्ते). Crop v39_bhedad_tryashre.png.",
+   "Line 3 ends with a line-end hyphen (कामेश्वरिमित्रेश्वरि-). द्वन्द्व read with व in both conjuncts (crop v39_dvandva.png)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 43,
+  "printed_number": "४०",
+  "kind": "verse",
+  "deva": "वसुकोणनिवासिन्यो यास्ताः संध्यारुणा वशिन्याद्याः । पुर्यष्टकमेवेदं चक्रतनोः संविदात्मनो देव्याः ॥ ४० ॥",
+  "scan_page": [
+   48
+  ],
+  "printed_page": "४२",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, 2 and 4 indented."
+  ],
+  "footnotes": []
  }
 ]
