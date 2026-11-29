@@ -20,7 +20,7 @@
   "n": 2,
   "printed_number": "१",
   "kind": "verse",
-  "deva": "सकलभुवनोदयस्थिति- लयमयलीलाविनोदनोद्युक्तः । अन्तर्लीनविमर्शः पातु महेशः प्रकाशमात्रतनुः ॥ १ ॥",
+  "deva": "सकलभुवनोदयस्थिति-लयमयलीलाविनोदनोद्युक्तः । अन्तर्लीनविमर्शः पातु महेशः प्रकाशमात्रतनुः ॥ १ ॥",
   "scan_page": [
    9
   ],
@@ -50,7 +50,7 @@
   "n": 4,
   "printed_number": "३",
   "kind": "verse",
-  "deva": "स्फुटशिवशक्तिसमागम- बीजाङ्कुररूपिणी पराशक्तिः । अणुतररूपानुत्तर- विमर्शलिपिलक्ष्यविग्रहा भाति ॥ ३ ॥",
+  "deva": "स्फुटशिवशक्तिसमागम-बीजाङ्कुररूपिणी पराशक्तिः । अणुतररूपानुत्तर-विमर्शलिपिलक्ष्यविग्रहा भाति ॥ ३ ॥",
   "scan_page": [
    12
   ],
@@ -88,6 +88,82 @@
   "uncertain": [],
   "notes": [
    "Four printed lines at the foot of the page. Avagraha printed in चित्तमयोऽहंकारः."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 7,
+  "printed_number": "६",
+  "kind": "verse",
+  "deva": "सितशोणबिन्दुयुगलं विविक्तशिवशक्तिसंकुचत्प्रसरम् । वागर्थसृष्टिहेतुः परस्परानुप्रविष्टविस्पष्टम् ॥ ६ ॥",
+  "scan_page": [
+   16,
+   17
+  ],
+  "printed_page": "8-9",
+  "uncertain": [],
+  "notes": [
+   "Split across pages: first half (two lines) at the foot of printed p. 8 (scan 16), second half (two lines, with the number) at the head of printed p. 9 (scan 17). No commentary intervenes; given as one record."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 8,
+  "printed_number": "७",
+  "kind": "verse",
+  "deva": "बिन्दुरहंकारात्मा रविरेतन्मिथुनसमरसाकारः । कामः कमनीयतया कला च दहनेन्दुविग्रहौ बिन्दू ॥ ७ ॥",
+  "scan_page": [
+   17
+  ],
+  "printed_page": "9",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, directly below verse 6 after a rule."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 9,
+  "printed_number": "८",
+  "kind": "verse",
+  "deva": "इति कामकलाविद्या देवीचक्रक्रमात्मिका सेयम् । विदिता येन स मुक्तो भवति महात्रिपुरसुन्दरीरूपः ॥ ८ ॥",
+  "scan_page": [
+   20
+  ],
+  "printed_page": "12",
+  "uncertain": [],
+  "notes": [
+   "Scan p. 20 is not a flat scan but a photograph of the open book showing printed pp. 12 and 13 side by side (a hand covers part of the lower right of p. 13, not touching the root verses). Read from the 300-dpi render of the photograph (5737 x 4303 px), where the type is sharp. Verse 8 is on the left page (printed 12)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 10,
+  "printed_number": "९",
+  "kind": "verse",
+  "deva": "स्फुरितादरुणाद्बिन्दो-र्नादब्रह्माङ्कुररवो व्यक्तः । तस्माद्गगन-समीरण-दहनोदक-भूमि-वर्णसंभूतिः ॥ ९ ॥",
+  "scan_page": [
+   20
+  ],
+  "printed_page": "13",
+  "uncertain": [],
+  "notes": [
+   "From the photograph on scan p. 20, right-hand page (printed 13). Lines 1 and 3 end with a hyphen; internal hyphens (गगन-समीरण, दहनोदक-भूमि-वर्ण) are printed in the line. Conjunct द्बि (द over ब with inner stroke) checked in crop b_v09_l1_photo (2x enlargement of the photo render)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 11,
+  "printed_number": "१०",
+  "kind": "verse",
+  "deva": "अथ विशदादपि बिन्दो-र्गगनानिल-वह्नि-वारि-भूमिजनिः । एतत्पञ्चकविकृति जगदिदमण्वाद्यजाण्डपर्यन्तम् ॥ १० ॥",
+  "scan_page": [
+   21
+  ],
+  "printed_page": "14",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines; line 1 ends with a hyphen, line 2 has printed internal hyphens."
   ],
   "footnotes": []
  }
