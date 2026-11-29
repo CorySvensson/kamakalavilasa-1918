@@ -310,5 +310,82 @@
    "Four printed lines directly after verse 18 (rule between); line 3 ends with a hyphen."
   ],
   "footnotes": []
+ },
+ {
+  "n": 21,
+  "printed_number": "२०",
+  "kind": "verse",
+  "deva": "या सान्तरोहरूपा परा महेशी त्रिभाविता सैव । स्पष्टा पश्यन्त्यादि-त्रिमातृकात्मा चक्रतां याता ॥ २० ॥",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "23",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines at the head of the page; line 3 ends with a hyphen."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 22,
+  "printed_number": "२१",
+  "kind": "verse",
+  "deva": "चक्रस्यापि महेश्या न भेदलेशोऽपि भाव्यते विबुधैः । अनयोः सूक्ष्माकारा परैव स्थूलयोश्च न कापि भिदा ॥ २१ ॥",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "23",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines directly after verse 20 (rule between). Line 4 checked at 400 dpi (crop b_v21_l4): स्थूलयोश्च with ū."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 23,
+  "printed_number": "२२",
+  "kind": "verse",
+  "deva": "मध्यं चक्रस्य स्यात् परामयं बिन्दुतत्त्वमेवेदम् । उच्छूनं तच्च यदा त्रिकोणरूपेण परिणतं स्पष्टम् ॥ २२ ॥",
+  "scan_page": [
+   32
+  ],
+  "printed_page": "25",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines; checked at 400 dpi (crop b_v22_l1l3). The first conjunct of मध्यं is ध्य (closed loop of ध)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 24,
+  "printed_number": "२३",
+  "kind": "verse",
+  "deva": "एतत्पश्यन्त्यादि-त्रितयनिदानं त्रिबीजरूपं च । वामा ज्येष्ठा रौद्री चाम्बिका चानुत्तरांशभूताः स्युः ॥ २३ ॥",
+  "scan_page": [
+   32,
+   33,
+   34
+  ],
+  "printed_page": "25-27",
+  "uncertain": [],
+  "notes": [
+   "Interrupted by commentary. First half (two root-type lines ending with a daṇḍa, unnumbered) printed after verse 22 at the foot of printed p. 25 (scan 32), between rules. Then the commentary fills printed p. 26 (scan 33); it glosses verse 22 and then this half ('त्रिबीजरूपं च इति ...') and closes with the marker ॥ २२ ॥. The second half (two lines with the number ॥२३॥) stands at the head of printed p. 27 (scan 34). Given as one record because the two halves together make one āryā and the number २३ is printed only once; a checker may prefer to treat the first half as the tail of verse 22's commentary unit. Number printed without inner spaces (॥२३॥)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 25,
+  "printed_number": "२४",
+  "kind": "verse",
+  "deva": "इच्छा-ज्ञान-क्रिया-शान्ताश्चैतास्तथोत्तरावयवाः । व्यस्ताव्यस्तं तदर्ण-द्वयमिदमेकादशात्म पश्यन्ती ॥ २४ ॥",
+  "scan_page": [
+   34
+  ],
+  "printed_page": "27",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines; lines 1 and 3 end with a hyphen; internal hyphens printed in line 1."
+  ],
+  "footnotes": []
  }
 ]
