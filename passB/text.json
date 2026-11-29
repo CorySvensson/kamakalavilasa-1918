@@ -718,5 +718,55 @@
    "Four printed lines at the foot of the page (crops b_v43_l1, b_v43)."
   ],
   "footnotes": []
+ },
+ {
+  "n": 47,
+  "printed_number": "४४",
+  "kind": "verse",
+  "deva": "अव्यक्तमहदहंकृति-तन्मात्राभीष्टविकृताङ्गनाकाराः । द्विरदच्छदनसरोजे जयन्ति गुप्ततरयोगिनीसंज्ञाः ॥ ४४ ॥",
+  "scan_page": [
+   51
+  ],
+  "printed_page": "45",
+  "uncertain": [
+   "विकृता: the sign under क read as the ṛ-hook (कृ); its shape is close to a subscript त, alternative विक्ता (crop b_v44_vikrta_zoom)."
+  ],
+  "notes": [
+   "Four printed lines at the foot of the page; line 1 ends with a hyphen. Crop b_v44."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 48,
+  "printed_number": "४५",
+  "kind": "verse",
+  "deva": "भूतानीन्द्रियदशकं मनश्च देव्या विकारषोडशकम् । कामाकर्षिण्यादि-स्वरूपतः षोडशारमध्यास्ते ॥ ४५ ॥",
+  "scan_page": [
+   52
+  ],
+  "printed_page": "46",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines; line 3 ends with a hyphen. मध्यास्ते: conjunct ध्य (closed loop) (crops b_v45, b_v45_l4)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 49,
+  "printed_number": "४६",
+  "kind": "verse",
+  "deva": "मुद्रास्त्रिखण्डया सह संविन्मय्यः समुच्छ्रिताः सर्वाः । आदिमहीगृहवासा भासा बालार्ककान्तिभिः सदृशाः ।४६।",
+  "scan_page": [
+   52
+  ],
+  "printed_page": "46",
+  "uncertain": [
+   "मय्यः in संविन्मय्यः: read य्य; alternative ध्य."
+  ],
+  "notes": [
+   "Four printed lines at the foot of the page (crop b_v46).",
+   "sic: the number is printed between single daṇḍas, '।४६।' (no space before the first), not double; recorded as printed."
+  ],
+  "footnotes": []
  }
 ]
