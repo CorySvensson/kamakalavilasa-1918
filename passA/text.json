@@ -828,5 +828,122 @@
    "Four printed lines, 2 and 4 indented. Crop v49_vidyantara.png."
   ],
   "footnotes": []
+ },
+ {
+  "n": 53,
+  "printed_number": "५०",
+  "kind": "verse",
+  "deva": "परमानन्दानुभवः परमगुरुनिर्विशेषबिन्द्वात्मा । स पुनः क्रमेणाभिन्नः कामेशत्वं ययौ चिद्विमर्शरूपम् ॥ ५० ॥",
+  "scan_page": [
+   55,
+   58
+  ],
+  "printed_page": "४९",
+  "uncertain": [
+   "बिन्द्वात्मा: lower member read as व (plain loop); crop v50_bindvatma.png."
+  ],
+  "notes": [
+   "Printed page 49 appears twice in the scan, as scan p.55 and again as scan p.58 (same impression, photographed twice); both images read and agree. Read mainly from scan p.55. Crop v50_kameshatvam.png.",
+   "The commentary on this verse on the same page breaks off in printed rows of dots (a lacuna in the commentary, not transcribed)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 54,
+  "printed_number": "५१",
+  "kind": "verse",
+  "deva": "आसीनः श्रीपीठे कृतयुगकाले गुरुः शिवो विद्याम् । तस्यै ददौ स्वशक्त्यै कामेश्वर्यै विमर्शरूपिण्यै ॥ ५१ ॥",
+  "scan_page": [
+   55,
+   58
+  ],
+  "printed_page": "४९",
+  "uncertain": [],
+  "notes": [
+   "On printed page 49, present twice in the scan (scan pp.55 and 58), both read and agreeing. No commentary follows this verse or verses 52-55: from here to the end the root verses follow one another separated only by rules."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 55,
+  "printed_number": "५२",
+  "kind": "verse",
+  "deva": "सापीशा मित्रेश-मुख्यान्स्वांशाञ्ज्येष्ठमध्यमालाख्यान् । चित्प्राणविषयरूपां-स्त्रेतादियुगादिकारणत्रिगुरून् ॥ ५२ ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "५०",
+  "uncertain": [
+   "स्वांशाञ्ज्येष्ठ: the stacked conjunct read as ञ्ज (ञ over ज) followed by a subscribed ये-stroke, i.e. ञ्ज्ये; crops v52_jyeshtha.png, v52_jyeshtha_800dpi.png, v52_svamsha_800dpi.png."
+  ],
+  "notes": [
+   "Lines 1 and 3 end with line-end hyphens (मित्रेश-, रूपां-). Crop v52_citprana.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 56,
+  "printed_number": "५३",
+  "kind": "verse",
+  "deva": "बीजत्रितयाधिपतीन् परीक्ष्य विद्यां प्रकाशयामास । एतैरोघत्रितयम् अनुग्रहीतुं गुरुक्रमो गदितः ॥ ५३ ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "५०",
+  "uncertain": [],
+  "notes": [
+   "Line 1 ends with पतीन् and line 3 with त्रितयम् (both with virāma); kept as separate words. Crops v53_etair.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 57,
+  "printed_number": "५४",
+  "kind": "verse",
+  "deva": "उदितः पुण्यानन्दा-दिति कामकलाङ्गनाविलासोऽयम् । परमशिवभुजङ्गपाशा-कर्षितचित्ताय कल्पते नित्यम् ॥ ५४ ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "५०",
+  "uncertain": [],
+  "notes": [
+   "Lines 1 and 3 end with line-end hyphens (पुण्यानन्दा-, पाशा-). Crop v54_bhujanga.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 58,
+  "printed_number": "५५",
+  "kind": "verse",
+  "deva": "चित्तान्तरङ्गचपल-तृष्णासलिलप्रपञ्चवाराशेः । यदनुग्रहेण तीर्ण-स्तस्मै श्रीनाथनाविकाय नमः ॥ ५५ ॥",
+  "scan_page": [
+   59,
+   60
+  ],
+  "printed_page": "५०-५१",
+  "uncertain": [],
+  "notes": [
+   "Split across a page turn: first half at the foot of scan p.59 (printed 50), second half with number at the head of scan p.60 (printed 51); one record. Lines 1 and 3 end with line-end hyphens (चपल-, तीर्ण-). Crops v55_prapanca.png, v55_tirna.png.",
+   "After this verse, between rules, three full rows of printed dots (about 48 dots each, counted by script on the 300 dpi image) stand before the colophon; recorded here as layout, not transcribed as a unit."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 59,
+  "printed_number": null,
+  "kind": "colophon",
+  "deva": "इति श्रीपुण्यानन्दयतिविरचितः कामकलाविलासः समाप्तः ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "५१",
+  "uncertain": [
+   "इति: the first letter is a slightly damaged इ with a speck below it (not a ड़); crop colophon_iti_800dpi.png."
+  ],
+  "notes": [
+   "Printed in smaller type between rules. Two spaces are printed between विरचितः and कामकलाविलासः; normalised to one. Crops colophon.png, colophon_samapta_800dpi.png.",
+   "Omitted after the colophon: the editor's closing verses (numbered १-३ and ending '॥ तिलकम् ॥', scan pp.60-61) and the benedictions 'श्रीशिवार्पणमस्तु ॥' and 'शुभमस्तु साधकपाठकश्रोतॄणाम् ॥' (scan p.61); scan p.62 is a blank end leaf."
+  ],
+  "footnotes": []
  }
 ]
