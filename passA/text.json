@@ -796,5 +796,37 @@
   "footnotes": [
    "Marker * (before मुद्राकारेण); footnote at the foot of scan p.53 (printed 47), two lines below a rule: '*मोचयन्ति ग्रहादिभ्यः पाशौघान्द्रावयन्ति च । मोचनं द्रावणं यस्मान्मुद्रास्ताः परिकीर्तिताः ॥' (in पाशौघान् the third syllable read as घा, alternative वा; crop fn_p53_footnote.png)."
   ]
+ },
+ {
+  "n": 51,
+  "printed_number": "४८",
+  "kind": "verse",
+  "deva": "अस्यास्त्वगादिसप्तक-माकारश्चैवमष्टकं स्पष्टम् । ब्राह्म्यादिमातृरूपं मध्यमभूबिम्बमेतदध्यास्ते ॥ ४८ ॥",
+  "scan_page": [
+   54
+  ],
+  "printed_page": "४८",
+  "uncertain": [
+   "ब्राह्म्यादि: the conjunct inside ह read as ह्म (a looped stroke inside the bowl), followed by a full या; alternative ह्य (ब्राह्यादि). Crop v48_brahmyadi_800dpi.png."
+  ],
+  "notes": [
+   "Line 1 ends with a line-end hyphen (सप्तक-); crop v48_saptaka_shcaivam.png. Crop v48_brahmyadi.png shows lines 3-4."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 52,
+  "printed_number": "४९",
+  "kind": "verse",
+  "deva": "अणिमादिभूतयोऽस्याः स्वीकृतकमनीयकामिनीरूपाः । विद्यान्तरगुणभावेन फलभूता भूनिकेतनगाः ॥ ४९ ॥",
+  "scan_page": [
+   54
+  ],
+  "printed_page": "४८",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, 2 and 4 indented. Crop v49_vidyantara.png."
+  ],
+  "footnotes": []
  }
 ]
