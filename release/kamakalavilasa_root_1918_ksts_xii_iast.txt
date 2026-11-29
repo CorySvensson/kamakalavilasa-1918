@@ -1,0 +1,62 @@
+Kāmakalāvilāsa of Puṇyānanda, root verses, as printed in Kashmir Series of Texts and Studies XII (Bombay 1918, with commentary), ed. Mukunda Rāma Śāstrī.
+Clean-room transcription, version 0.9 (public review draft). Misprints kept as printed; see established/text.json for sic notes.
+
+atha kāmakalāvilāsaḥ śrīmatpuṇyānandācāryaviracitaḥ |
+sakalabhuvanodayasthiti-layamayalīlāvinodanodyuktaḥ | antarlīnavimarśaḥ pātu maheśaḥ prakāśamātratanuḥ || 1 ||
+sā jayati śaktirādyā nijasukhamayanityanirupamākārā | bhāvicarācarabījaṃ śivarūpavimarśanirmalādarśaḥ || 2 ||
+sphuṭaśivaśaktisamāgama-bījāṅkurarūpiṇī parāśaktiḥ | aṇutararūpānuttara-vimarśalipilakṣyavigrahā bhāti || 3 ||
+paraśivaravikaranikare pratiphalati vimarśadarpaṇe viśade | pratirucirucire kuḍye cittamaye niviśate mahābinduḥ || 4 ||
+cittamayo'haṃkāraḥ suvyaktāhārṇasamarasākāraḥ | śivaśaktimithunapiṇḍaḥ kavalīkṛtabhuvanamaṇḍalo jayati || 5 ||
+sitaśoṇabinduyugalaṃ viviktaśivaśaktisaṃkucatprasaram | vāgarthasṛṣṭihetuḥ parasparānupraviṣṭavispaṣṭam || 6 ||
+bindurahaṃkārātmā raviretanmithunasamarasākāraḥ | kāmaḥ kamanīyatayā kalā ca dahanenduvigrahau bindū || 7 ||
+iti kāmakalāvidyā devīcakrakramātmikā seyam | viditā yena sa mukto bhavati mahātripurasundarīrūpaḥ || 8 ||
+sphuritādaruṇādbindo-rnādabrahmāṅkurāravo vyaktaḥ | tasmādgagana-samīraṇa-dahanodaka-bhūmi-varṇasaṃbhūtiḥ || 9 ||
+atha viśadādapi bindo-rgaganānila-vahni-vāri-bhūmijaniḥ | etatpañcakavikṛti jagadidamaṇvādyajāṇḍaparyantam || 10 ||
+bindudvitayaṃ yadvad bhedavihīnaṃ parasparaṃ tadvat | vidyādevatayorapi na bhedaleśo'sti vedyavedakayoḥ || 11 ||
+vāgarthau nityayuktau parasparaṃ śaktiśivamayāvetau | sṛṣṭisthitilayabhedau tridhā vibhaktau tribījarūpeṇa || 12 ||
+mātā mānaṃ meyaṃ bindutrayaṃ bhinnabījarūpāṇi | dhāmatraya-pīṭhatraya-śaktitrayabhedabhāvitānyapi ca || 13 ||
+teṣu krameṇa liṅga-trayaṃ tadvacca mātṛkātritayam | itthaṃ tritayapurīyā turīyapīṭhā ca bhedinī vidyā || 14 ||
+śabda-sparśau rūpaṃ rasa-gandhau ceti bhūtasūkṣmāṇi | vyāpakamādyaṃ vyāpyaṃ tūttarameva krameṇa pañcadaśa || 15 ||
+pañcadaśākṣararūpā nityā caiṣā hi bhautikābhimatā | nityāḥ śabdādiguṇa-prabhedabhinnāstathānayā vyāptāḥ || 16 ||
+nityāstithyākārā-stithayaśca śivaśaktisamarasākārāḥ | divasaniśāmayyastāḥ śrīvarṇāste'pi taddvayīrūpāḥ || 17 ||
+svara-vyañjana-bindutraya-samaṃṣṭibhedairvibhāvitākārā | ṣaṭtriṃśattattvātmā tattvātītā ca kevalā vidyā || 18 ||
+vidyāpi tādṛgātmā sūkṣmā sā tripurasundarī devī | vidyāvedyātmakayo-ratyantābhedamāmanantyāryāḥ || 19 ||
+yā sāntaroharūpā parā maheśī tribhāvitā saiva | spaṣṭā paśyantyādi-trimātṛkātmā cakratāṃ yātā || 20 ||
+cakrasyāpi maheśyā na bhedaleśo'pi bhāvyate vibudhaiḥ | anayoḥ sūkṣmākārā paraiva sthūlayośca na kāpi bhidā || 21 ||
+madhyaṃ cakrasya syāt parāmayaṃ bindutattvamevedam | ucchūnaṃ tacca yadā trikoṇarūpeṇa pariṇataṃ spaṣṭam || 22 ||
+etatpaśyantyādi-tritayanidānaṃ tribījarūpaṃ ca | vāmā jyeṣṭhā raudrī cāmbikā cānuttarāṃśabhūtāḥ syuḥ || 23 ||
+icchā-jñāna-kriyā-śāntāścaitāstathottarāvayavāḥ | vyastāvyastaṃ tadarṇa-dvayamidamekādaśātma paśyantī || 24 ||
+evaṃ kāmakalātmā tribindutattvasvarūpavarṇamayī | seyaṃ trikoṇarūpaṃ yātā triguṇasvarūpiṇī mātā || 25 ||
+ekā parā................
+............tadanyā vāmādivyaṣṭimātrasṛṣṭyātmā | tena navātmā jātā mātā........................ ||
+..sā madhyamābhidhānābhyām || 26 ||
+dvividhā madhyamā sā sūkṣma-sthūlākṛtiḥ sthitā sūkṣmā | navanādayamī sthūlā navavarṇātmā ca bhūtalipyākhyā || 27 ||
+ādyā kāraṇamanyā kāryaṃ tvanayoryatastato hetoḥ | saiveyaṃ nahi bheda-stādātmyaṃ hetuhetumadabhīṣṭam || 28 ||
+śa-ṣa-sa-pavargamayaṃ tadvasukoṇaṃ madhyakoṇavistāraḥ | navakoṇaṃ madhyaṃ ce-tyasmiṃściddīpadīpike daśake || 29 ||
+tacchāyādvitayamidaṃ daśāracakradvayātmanā vitatam | ta-ṭa-ca-kavargacatuṣṭaya-vilasanavispaṣṭakoṇavistāram || 30 ||
+etaccatuṣkaprabhayā samupetaṃ daśārapariṇāmaḥ | ādisvaracaturdaśa-varṇamayāśraṃ caturdaśāramabhūt || 31 ||
+parayā paśyantyāpi ca madhyamayā sthūlavarṇarūpiṇyā | ābhirekonapañcā-śadakṣarātmā vaikharī jātā || 32 ||
+kādibhiraṣṭabhirupacita-maṣṭadalābjaṃ ca vaikharīvargaiḥ || svaragaṇasamuditametad dvyaṣṭadalāmbhoruhaṃ ca saṃcintyam || 33 ||
+bindutrayamayateja-stritayavikāraṃ ca tāni vṛttāni | bhūbimbatrayametat paśyantyāditrimātṛviśrānti || 34 ||
+kramaṇaṃ padavikṣepaḥ kramodayastena kathyate dvedhā | āvaraṇaṃ gurupaṅkti-dvayamidamambāpadāmbujaprasaram || 35 ||
+seyaṃ parā maheśī cakrākāreṇa pariṇameta yadā | taddehāvayavānāṃ pariṇatirāvaraṇadevatāḥ sarvāḥ || 36 ||
+āsīnā bindumaye cakre sā tripurasundarī devī | kāmeśvarāṅkanilayā kalayā candrasya kalpitottaṃsā || 37 ||
+pāśāṅkuśekṣucāpa-prasūnaśarapañcakāñcitasvakarā | bālāruṇāruṇāṅgī śaśibhānukṛśānulocanatritayā || 38 ||
+tanmithunaṃ guṇabhedād-āste bindutrayātmake tryaśre | kāmeśvarimitreśvari-pramukhadvandvatrayātmanā vitatam || 39 ||
+vasukoṇanivāsinyo yāstāḥ saṃdhyāruṇā vaśinyādyāḥ | puryaṣṭakamevedaṃ cakratanoḥ saṃvidātmano devyāḥ || 40 ||
+tadviṣayavṛttayastāḥ sarvajñādisvarūpamāpannāḥ | antardaśāranilayā lasanti śaradindusundarākārāḥ || 41 ||
+tadbāhyapaṅktikoṇeṣu yoginyaḥ sarvasiddhidāḥ pūrvāḥ | devīdhīkarmendriya-viṣayamayyo viśadaveśabhūṣāḍhyāḥ || 42 ||
+bhuvanāracakrabhavanā devīmanukaraṇavivaraṇasphuraṇāḥ | saṃdhyāsavarṇavasanāḥ saṃcintyāḥ saṃpradāyayoginyaḥ || 43 ||
+avyaktamahadahaṃkṛti-tanmātrābhīṣṭavikṛtāṅganākārāḥ | dviradacchadanasaroje jayanti guptatarayoginīsaṃjñāḥ || 44 ||
+bhūtānīndriyadaśakaṃ manaśca devyā vikāraṣoḍaśakam | kāmākarṣiṇyādi-svarūpataḥ ṣoḍaśāramadhyāste || 45 ||
+mudrāstrikhaṇḍayā saha saṃvinmayyaḥ samucchritāḥ sarvāḥ | ādimahīgṛhavāsā bhāsā bālārkakāntibhiḥ sadṛśāḥ | 46 |
+ādhāranavakasthā navacakratvena pariṇatiṃ yātāḥ | navanāthaśaktayo'pi ca mudrākāreṇa tāścakre || 47 ||
+asyāstvagādisaptaka-mākāraścaivamaṣṭakaṃ spaṣṭam | brāhmyādimātṛrūpaṃ madhyamabhūbimbametadadhyāste || 48 ||
+aṇimādibhūtayo'syāḥ svīkṛtakamanīyakāminīrūpāḥ | vidyāntaraguṇabhāvena phalabhūtā bhūniketanagāḥ || 49 ||
+paramānandānubhavaḥ paramagurunirviśeṣabindvātmā | sa punaḥ krameṇābhinnaḥ kāmeśatvaṃ yayau cidvimarśarūpam || 50 ||
+āsīnaḥ śrīpīṭhe kṛtayugakāle guruḥ śivo vidyām | tasyai dadau svaśaktyai kāmeśvaryai vimarśarūpiṇyai || 51 ||
+sāpīśā mitreśa-mukhyānsvāṃśāñjeṣṭhamadhyamālākhyān | citprāṇaviṣayarūpāṃ-stretādiyugādikāraṇatrigurūn || 52 ||
+bījatritayādhipatīn parīkṣya vidyāṃ prakāśayāmāsa | etairoghatritayam anugrahītuṃ gurukramo gaditaḥ || 53 ||
+uditaḥ puṇyānandā-diti kāmakalāṅganāvilāso'yam | paramaśivabhujaṅgapāśā-karṣitacittāya kalpate nityam || 54 ||
+cittāntaraṅgacapala-tṛṣṇāsalilaprapañcavārāśeḥ | yadanugraheṇa tīrṇa-stasmai śrīnāthanāvikāya namaḥ || 55 ||
+iti śrīpuṇyānandayativiracitaḥ kāmakalāvilāsaḥ samāptaḥ ||

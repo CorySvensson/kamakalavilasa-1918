@@ -1,0 +1,1012 @@
+[
+ {
+  "n": 1,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "अथ कामकलाविलासः श्रीमत्पुण्यानन्दाचार्यविरचितः ।",
+  "scan_page": [
+   9
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": [
+   "Three printed lines: 'अथ' (small), 'कामकलाविलासः' (very large display type), 'श्रीमत्पुण्यानन्दाचार्यविरचितः ।' (small, between rules). Printed page 1 carries no page number.",
+   "Omitted above the heading: the invocation line 'ओं नमः शिवाय ...' over an ornamental rule; omitted below: the commentator's opening verse in small type (commentary)."
+  ],
+  "footnotes": [],
+  "source_unit_A": 1
+ },
+ {
+  "n": 2,
+  "printed_number": "१",
+  "kind": "verse",
+  "deva": "सकलभुवनोदयस्थिति-लयमयलीलाविनोदनोद्युक्तः । अन्तर्लीनविमर्शः पातु महेशः प्रकाशमात्रतनुः ॥ १ ॥",
+  "scan_page": [
+   9
+  ],
+  "printed_page": null,
+  "uncertain": [
+   "प्रकाशमात्रतनुः: a small dot sits at headline level just right of the ā-stroke of मा (could be taken as मांत्र); read as a speck/broken type, not an anusvāra, since it is below the headline. Crop v01_matra.png."
+  ],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (स्थिति-)."
+  ],
+  "footnotes": [],
+  "source_unit_A": 2
+ },
+ {
+  "n": 3,
+  "printed_number": "२",
+  "kind": "verse",
+  "deva": "सा जयति शक्तिराद्या निजसुखमयनित्यनिरुपमाकारा । भाविचराचरबीजं शिवरूपविमर्शनिर्मलादर्शः ॥ २ ॥",
+  "scan_page": [
+   11
+  ],
+  "printed_page": "३",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, 2 and 4 indented."
+  ],
+  "footnotes": [],
+  "source_unit_A": 3
+ },
+ {
+  "n": 4,
+  "printed_number": "३",
+  "kind": "verse",
+  "deva": "स्फुटशिवशक्तिसमागम-बीजाङ्कुररूपिणी पराशक्तिः । अणुतररूपानुत्तर-विमर्शलिपिलक्ष्यविग्रहा भाति ॥ ३ ॥",
+  "scan_page": [
+   12
+  ],
+  "printed_page": "४",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines; lines 1 and 3 end with hyphens."
+  ],
+  "footnotes": [],
+  "source_unit_A": 4
+ },
+ {
+  "n": 5,
+  "printed_number": "४",
+  "kind": "verse",
+  "deva": "परशिवरविकरनिकरे प्रतिफलति विमर्शदर्पणे विशदे । प्रतिरुचिरुचिरे कुड्ये चित्तमये निविशते महाबिन्दुः ॥ ४ ॥",
+  "scan_page": [
+   14
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, 2 and 4 indented."
+  ],
+  "footnotes": [],
+  "source_unit_A": 5
+ },
+ {
+  "n": 6,
+  "printed_number": "५",
+  "kind": "verse",
+  "deva": "चित्तमयोऽहंकारः सुव्यक्ताहार्णसमरसाकारः । शिवशक्तिमिथुनपिण्डः कवलीकृतभुवनमण्डलो जयति ॥ ५ ॥",
+  "scan_page": [
+   15
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, 2 and 4 indented; avagraha printed in चित्तमयोऽहंकारः."
+  ],
+  "footnotes": [],
+  "source_unit_A": 6
+ },
+ {
+  "n": 7,
+  "printed_number": "६",
+  "kind": "verse",
+  "deva": "सितशोणबिन्दुयुगलं विविक्तशिवशक्तिसंकुचत्प्रसरम् । वागर्थसृष्टिहेतुः परस्परानुप्रविष्टविस्पष्टम् ॥ ६ ॥",
+  "scan_page": [
+   16,
+   17
+  ],
+  "printed_page": "८-९",
+  "uncertain": [],
+  "notes": [
+   "Split across a page turn: first half (two lines, ending with daṇḍa) at the foot of scan p.16 (printed 8), second half (two lines with number) at the head of scan p.17 (printed 9); given as one record."
+  ],
+  "footnotes": [],
+  "source_unit_A": 7
+ },
+ {
+  "n": 8,
+  "printed_number": "७",
+  "kind": "verse",
+  "deva": "बिन्दुरहंकारात्मा रविरेतन्मिथुनसमरसाकारः । कामः कमनीयतया कला च दहनेन्दुविग्रहौ बिन्दू ॥ ७ ॥",
+  "scan_page": [
+   17
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, 2 and 4 indented."
+  ],
+  "footnotes": [],
+  "source_unit_A": 8
+ },
+ {
+  "n": 9,
+  "printed_number": "८",
+  "kind": "verse",
+  "deva": "इति कामकलाविद्या देवीचक्रक्रमात्मिका सेयम् । विदिता येन स मुक्तो भवति महात्रिपुरसुन्दरीरूपः ॥ ८ ॥",
+  "scan_page": [
+   20
+  ],
+  "printed_page": "१२",
+  "uncertain": [],
+  "notes": [
+   "Scan p.20 is a photograph of the open book showing printed pp. 12-13 as a two-page spread; a hand rests on the lower part of printed p.13 but does not cover the root verses. This verse is on the left page (printed 12)."
+  ],
+  "footnotes": [],
+  "source_unit_A": 9
+ },
+ {
+  "n": 10,
+  "printed_number": "९",
+  "kind": "verse",
+  "deva": "स्फुरितादरुणाद्बिन्दो-र्नादब्रह्माङ्कुरारवो व्यक्तः । तस्माद्गगन-समीरण-दहनोदक-भूमि-वर्णसंभूतिः ॥ ९ ॥",
+  "scan_page": [
+   20
+  ],
+  "printed_page": "१३",
+  "uncertain": [
+   "द्बिन्दो: lower member of the conjunct read as ब (inner diagonal visible), not व; crop v09_bindo_brahma.png.",
+   "ब्रह्मा: read ब (diagonal visible); crop v09_brahma.png."
+  ],
+  "notes": [
+   "Right page (printed 13) of the photographed spread on scan p.20.",
+   "Line 1 ends with a line-end hyphen (बिन्दो-); the hyphens inside गगन-समीरण- and दहनोदक-भूमि-वर्ण are printed as compound separators (गगन-समीरण- also falls at a line end) and are kept."
+  ],
+  "footnotes": [],
+  "source_unit_A": 10
+ },
+ {
+  "n": 11,
+  "printed_number": "१०",
+  "kind": "verse",
+  "deva": "अथ विशदादपि बिन्दो-र्गगनानिल-वह्नि-वारि-भूमिजनिः । एतत्पञ्चकविकृति जगदिदमण्वाद्यजाण्डपर्यन्तम् ॥ १० ॥",
+  "scan_page": [
+   21
+  ],
+  "printed_page": "१४",
+  "uncertain": [],
+  "notes": [
+   "Line 1 ends with a line-end hyphen (बिन्दो-); the hyphens in गगनानिल-वह्नि-वारि-भूमिजनिः are printed compound separators, kept."
+  ],
+  "footnotes": [],
+  "source_unit_A": 11
+ },
+ {
+  "n": 12,
+  "printed_number": "११",
+  "kind": "verse",
+  "deva": "बिन्दुद्वितयं यद्वद् भेदविहीनं परस्परं तद्वत् । विद्यादेवतयोरपि न भेदलेशोऽस्ति वेद्यवेदकयोः ॥ ११ ॥",
+  "scan_page": [
+   22
+  ],
+  "printed_page": "१५",
+  "uncertain": [
+   "द्वितयं, यद्वद्: lower member of the conjunct read as व (plain loop, no inner diagonal such as the ब of बिन्दु beside it shows); crop v11_dvitaya.png."
+  ],
+  "notes": [
+   "Four printed lines, 2 and 4 indented; यद्वद् and तद्वत् printed with virāma."
+  ],
+  "footnotes": [],
+  "source_unit_A": 12
+ },
+ {
+  "n": 13,
+  "printed_number": "१२",
+  "kind": "verse",
+  "deva": "वागर्थौ नित्ययुक्तौ परस्परं शक्तिशिवमयावेतौ । सृष्टिस्थितिलयभेदौ त्रिधा विभक्तौ त्रिबीजरूपेण ॥ १२ ॥",
+  "scan_page": [
+   22
+  ],
+  "printed_page": "१५",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, 2 and 4 indented."
+  ],
+  "footnotes": [],
+  "source_unit_A": 13
+ },
+ {
+  "n": 14,
+  "printed_number": "१३",
+  "kind": "verse",
+  "deva": "माता मानं मेयं बिन्दुत्रयं भिन्नबीजरूपाणि । धामत्रय-पीठत्रय-शक्तित्रयभेदभावितान्यपि च ॥ १३ ॥",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "१७",
+  "uncertain": [],
+  "notes": [
+   "Line 3 'धामत्रय-पीठत्रय-' has a printed compound hyphen inside and a line-end hyphen; both kept."
+  ],
+  "footnotes": [],
+  "source_unit_A": 14
+ },
+ {
+  "n": 15,
+  "printed_number": "१४",
+  "kind": "verse",
+  "deva": "तेषु क्रमेण लिङ्ग-त्रयं तद्वच्च मातृकात्रितयम् । इत्थं त्रितयपुरीया तुरीयपीठा च भेदिनी विद्या ॥ १४ ॥",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "१७",
+  "uncertain": [
+   "तेषु: read ष (inner stroke), not प; crop v14_teshu_tadvacca.png."
+  ],
+  "notes": [
+   "Line 1 ends with a line-end hyphen (लिङ्ग-)."
+  ],
+  "footnotes": [],
+  "source_unit_A": 15
+ },
+ {
+  "n": 16,
+  "printed_number": "१५",
+  "kind": "verse",
+  "deva": "शब्द-स्पर्शौ रूपं रस-गन्धौ चेति भूतसूक्ष्माणि । व्यापकमाद्यं व्याप्यं तूत्तरमेव क्रमेण पञ्चदश ॥ १५ ॥",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "१८",
+  "uncertain": [],
+  "notes": [
+   "Printed compound hyphens in शब्द-स्पर्शौ and रस-गन्धौ kept."
+  ],
+  "footnotes": [],
+  "source_unit_A": 16
+ },
+ {
+  "n": 17,
+  "printed_number": "१६",
+  "kind": "verse",
+  "deva": "पञ्चदशाक्षररूपा नित्या चैषा हि भौतिकाभिमता । नित्याः शब्दादिगुण-प्रभेदभिन्नास्तथानया व्याप्ताः ॥ १६ ॥",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "१८",
+  "uncertain": [],
+  "notes": [
+   "Line 3 ends with a line-end hyphen (शब्दादिगुण-)."
+  ],
+  "footnotes": [],
+  "source_unit_A": 17
+ },
+ {
+  "n": 18,
+  "printed_number": "१७",
+  "kind": "verse",
+  "deva": "नित्यास्तिथ्याकारा-स्तिथयश्च शिवशक्तिसमरसाकाराः । दिवसनिशामय्यस्ताः श्रीवर्णास्तेऽपि तद्द्वयीरूपाः ॥ १७ ॥",
+  "scan_page": [
+   25,
+   26
+  ],
+  "printed_page": "१८-१९",
+  "uncertain": [
+   "मय्यस्ताः: the conjunct after म read as य्य (half-य with a sharp hooked top, matching the य्य of विषयमय्यो in verse 42), not ध्य (the half-ध of मध्यं in verse 22 has a rounded double bump); comparison crop cmp_dhya_yya_800dpi.png (left: मध्यं v.22; centre: मय्यो v.42; right: this word). Alternative ध्य (मध्यस्ताः). Crops v17_madhya_dvayi.png, v17_madhya_800dpi.png. Revised from an initial ध्य reading after the comparison.",
+   "तद्द्वयीरूपाः: the stacked conjunct read as द over द्व (lower member has a loop and a tail, unlike the plain द्व of तद्वच्च in verse 14); alternative तद्वयी. Crop v17_dvayi_800dpi.png."
+  ],
+  "notes": [
+   "Split across a page turn: first half (two lines) at the foot of scan p.25 (printed 18), second half with number at the head of scan p.26 (printed 19); one record. Line 1 ends with a line-end hyphen (नित्यास्तिथ्याकारा-)."
+  ],
+  "footnotes": [],
+  "source_unit_A": 18
+ },
+ {
+  "n": 19,
+  "printed_number": "१८",
+  "kind": "verse",
+  "deva": "स्वर-व्यञ्जन-बिन्दुत्रय-समंष्टिभेदैर्विभाविताकारा । षट्त्रिंशत्तत्त्वात्मा तत्त्वातीता च केवला विद्या ॥ १८ ॥",
+  "scan_page": [
+   27,
+   28
+  ],
+  "printed_page": "२०-२१",
+  "uncertain": [],
+  "notes": [
+   "Split across a page turn: first half (two lines) at the foot of scan p.27 (printed 20), second half at the head of scan p.28 (printed 21); one record.",
+   "Line 1 'स्वर-व्यञ्जन-बिन्दुत्रय-' has printed compound hyphens and a line-end hyphen; kept.",
+   "षट्त्रिंशत्तत्त्वात्मा and तत्त्वातीता: the त्त्व ligature checked at 800 dpi (crop v18_tattva_800dpi.png; v18_shattrimshat.png).",
+   "established d002: B -> स्वर-व्यञ्जन-बिन्दुत्रय-समंष्टिभेदैर्विभाविताकारा; scan p.27-28, verse 18: an anusvāra dot is printed over म (समंष्टि), sic (expected समष्टि); pass A had normalised it"
+  ],
+  "footnotes": [],
+  "source_unit_A": 19
+ },
+ {
+  "n": 20,
+  "printed_number": "१९",
+  "kind": "verse",
+  "deva": "विद्यापि तादृगात्मा सूक्ष्मा सा त्रिपुरसुन्दरी देवी । विद्यावेद्यात्मकयो-रत्यन्ताभेदमामनन्त्यार्याः ॥ १९ ॥",
+  "scan_page": [
+   28
+  ],
+  "printed_page": "२१",
+  "uncertain": [],
+  "notes": [
+   "Line 3 ends with a line-end hyphen (विद्यावेद्यात्मकयो-)."
+  ],
+  "footnotes": [],
+  "source_unit_A": 20
+ },
+ {
+  "n": 21,
+  "printed_number": "२०",
+  "kind": "verse",
+  "deva": "या सान्तरोहरूपा परा महेशी त्रिभाविता सैव । स्पष्टा पश्यन्त्यादि-त्रिमातृकात्मा चक्रतां याता ॥ २० ॥",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "२३",
+  "uncertain": [],
+  "notes": [
+   "Line 3 ends with a line-end hyphen (पश्यन्त्यादि-)."
+  ],
+  "footnotes": [],
+  "source_unit_A": 21
+ },
+ {
+  "n": 22,
+  "printed_number": "२१",
+  "kind": "verse",
+  "deva": "चक्रस्यापि महेश्या न भेदलेशोऽपि भाव्यते विबुधैः । अनयोः सूक्ष्माकारा परैव स्थूलयोश्च न कापि भिदा ॥ २१ ॥",
+  "scan_page": [
+   30
+  ],
+  "printed_page": "२३",
+  "uncertain": [],
+  "notes": [
+   "विबुधैः: ब confirmed (inner diagonal), crop v21_vibudhaih.png."
+  ],
+  "footnotes": [],
+  "source_unit_A": 22
+ },
+ {
+  "n": 23,
+  "printed_number": "२२",
+  "kind": "verse",
+  "deva": "मध्यं चक्रस्य स्यात् परामयं बिन्दुतत्त्वमेवेदम् । उच्छूनं तच्च यदा त्रिकोणरूपेण परिणतं स्पष्टम् ॥ २२ ॥",
+  "scan_page": [
+   32
+  ],
+  "printed_page": "२५",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, 2 and 4 indented; स्यात् printed with virāma."
+  ],
+  "footnotes": [],
+  "source_unit_A": 23
+ },
+ {
+  "n": 24,
+  "printed_number": "२३",
+  "kind": "verse",
+  "deva": "एतत्पश्यन्त्यादि-त्रितयनिदानं त्रिबीजरूपं च । वामा ज्येष्ठा रौद्री चाम्बिका चानुत्तरांशभूताः स्युः ॥ २३ ॥",
+  "scan_page": [
+   32,
+   34
+  ],
+  "printed_page": "२५, २७",
+  "uncertain": [],
+  "notes": [
+   "Printed in two places: the first half (two lines, ending with daṇḍa, between rules) at the foot of scan p.32 (printed 25); then a full page of commentary (scan p.33, printed 26, ending with the commentary's '॥ २२ ॥'); the second half with the number at the head of scan p.34 (printed 27). Given as one record.",
+   "Line 1 ends with a line-end hyphen (पश्यन्त्यादि-)."
+  ],
+  "footnotes": [],
+  "source_unit_A": 24
+ },
+ {
+  "n": 25,
+  "printed_number": "२४",
+  "kind": "verse",
+  "deva": "इच्छा-ज्ञान-क्रिया-शान्ताश्चैतास्तथोत्तरावयवाः । व्यस्ताव्यस्तं तदर्ण-द्वयमिदमेकादशात्म पश्यन्ती ॥ २४ ॥",
+  "scan_page": [
+   34
+  ],
+  "printed_page": "२७",
+  "uncertain": [
+   "द्वयमिदम्: lower member of the conjunct read as व (plain loop); crop v24_dvayam_ekadashatma.png."
+  ],
+  "notes": [
+   "Line 1 'इच्छा-ज्ञान-क्रिया-' has printed compound hyphens and a line-end hyphen; line 3 ends with a line-end hyphen (तदर्ण-).",
+   "एकादशात्म printed without a final consonant or visarga (crop v24_dvayam_ekadashatma.png); recorded as printed."
+  ],
+  "footnotes": [],
+  "source_unit_A": 25
+ },
+ {
+  "n": 26,
+  "printed_number": "२५",
+  "kind": "verse",
+  "deva": "एवं कामकलात्मा त्रिबिन्दुतत्त्वस्वरूपवर्णमयी । सेयं त्रिकोणरूपं याता त्रिगुणस्वरूपिणी माता ॥ २५ ॥",
+  "scan_page": [
+   35
+  ],
+  "printed_page": "२८",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, 2 and 4 indented."
+  ],
+  "footnotes": [],
+  "source_unit_A": 26
+ },
+ {
+  "n": 27,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "एका परा................",
+  "scan_page": [
+   35
+  ],
+  "printed_page": "२८",
+  "uncertain": [],
+  "notes": [
+   "Unnumbered fragment in root-verse type, alone on one line between a rule and the commentary: the two words followed by a printed row of 16 dots (counted on crop v26a_eka_para_dots.png) marking a gap in the text. Dots transcribed as full stops, one per printed dot.",
+   "First of three lacunose root-verse pieces printed before the large-type line numbered २६ (records 27-29)."
+  ],
+  "footnotes": [],
+  "source_unit_A": 27
+ },
+ {
+  "n": 28,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "............तदन्या वामादिव्यष्टिमात्रसृष्ट्यात्मा । तेन नवात्मा जाता माता........................ ॥",
+  "scan_page": [
+   36,
+   37
+  ],
+  "printed_page": "२९-३०",
+  "uncertain": [],
+  "notes": [
+   "Unnumbered lacunose half-verse pair in root-verse type. First half at the foot of scan p.36 (printed 29): a row of 12 printed dots, then तदन्या, next line वामादिव्यष्टिमात्रसृष्ट्यात्मा । (crop v26b_tadanya_dots.png). Second half at the head of scan p.37 (printed 30), across the page turn with no commentary between: तेन नवात्मा जाता / माता followed by 24 printed dots, a gap, and ॥ with no number (crop v26c_mata_dots.png). Dots transcribed one full stop per printed dot.",
+   "The commentary following this piece on scan p.37 closes with '॥ २६ ॥'."
+  ],
+  "footnotes": [],
+  "source_unit_A": 28
+ },
+ {
+  "n": 29,
+  "printed_number": "२६",
+  "kind": "verse",
+  "deva": "..सा मध्यमाभिधानाभ्याम् ॥ २६ ॥",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "३१",
+  "uncertain": [],
+  "notes": [
+   "A single line in root-verse type at the head of scan p.38 (printed 31), opening with two printed dots (lacuna), then सा मध्यमाभिधानाभ्याम् and the number २६; rule below. Crop v26d_sa_madhyama.png. This is the only large-type line carrying the number २६; it is preceded (after a rule) by the commentary's introduction at the foot of scan p.37."
+  ],
+  "footnotes": [],
+  "source_unit_A": 29
+ },
+ {
+  "n": 30,
+  "printed_number": "२७",
+  "kind": "verse",
+  "deva": "द्विविधा मध्यमा सा सूक्ष्म-स्थूलाकृतिः स्थिता सूक्ष्मा । नवनादयमी स्थूला नववर्णात्मा च भूतलिप्याख्या ॥ २७ ॥",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "३१",
+  "uncertain": [
+   "द्विविधा: lower member read as व (plain loop); crop v27_dvividha.png."
+  ],
+  "notes": [
+   "sic: नवनादयमी (letters य and म transposed against the expected नवनादमयी, which the commentary on the same page quotes); recorded as printed. Crop v27_navanadamayi.png.",
+   "Printed compound hyphen in सूक्ष्म-स्थूलाकृतिः kept."
+  ],
+  "footnotes": [],
+  "source_unit_A": 30
+ },
+ {
+  "n": 31,
+  "printed_number": "२८",
+  "kind": "verse",
+  "deva": "आद्या कारणमन्या कार्यं त्वनयोर्यतस्ततो हेतोः । सैवेयं नहि भेद-स्तादात्म्यं हेतुहेतुमदभीष्टम् ॥ २८ ॥",
+  "scan_page": [
+   38
+  ],
+  "printed_page": "३१",
+  "uncertain": [],
+  "notes": [
+   "Line 3 ends with a line-end hyphen (भेद-). हेतुहेतुमदभीष्टम् printed with full द before भी (crop v28_hetuhetumad.png)."
+  ],
+  "footnotes": [],
+  "source_unit_A": 31
+ },
+ {
+  "n": 32,
+  "printed_number": "२९",
+  "kind": "verse",
+  "deva": "श-ष-स-पवर्गमयं तद्वसुकोणं मध्यकोणविस्तारः । नवकोणं मध्यं चे-त्यस्मिंश्चिद्दीपदीपिके दशके ॥ २९ ॥",
+  "scan_page": [
+   40
+  ],
+  "printed_page": "३३",
+  "uncertain": [
+   "तद्वसुकोणं: lower member read as व (plain loop); crop v29_tadvasu.png."
+  ],
+  "notes": [
+   "Printed compound hyphens in श-ष-स-पवर्गमयं kept; line 3 ends with a line-end hyphen (चे-). त्यस्मिंश्चिद्दीपदीपिके checked on crop v29_cidd.png."
+  ],
+  "footnotes": [],
+  "source_unit_A": 32
+ },
+ {
+  "n": 33,
+  "printed_number": "३०",
+  "kind": "verse",
+  "deva": "तच्छायाद्वितयमिदं दशारचक्रद्वयात्मना विततम् । त-ट-च-कवर्गचतुष्टय-विलसनविस्पष्टकोणविस्तारम् ॥ ३० ॥",
+  "scan_page": [
+   40,
+   41
+  ],
+  "printed_page": "३३-३४",
+  "uncertain": [],
+  "notes": [
+   "Printed in two places: first half (two lines, ending with daṇḍa) at the foot of scan p.40 (printed 33); commentary on it at the head of scan p.41 (printed 34); second half with the number further down scan p.41. One record.",
+   "Line 3 'त-ट-च-कवर्गचतुष्टय-' has printed compound hyphens and a line-end hyphen; kept."
+  ],
+  "footnotes": [],
+  "source_unit_A": 33
+ },
+ {
+  "n": 34,
+  "printed_number": "३१",
+  "kind": "verse",
+  "deva": "एतच्चतुष्कप्रभया समुपेतं दशारपरिणामः । आदिस्वरचतुर्दश-वर्णमयाश्रं चतुर्दशारमभूत् ॥ ३१ ॥",
+  "scan_page": [
+   41,
+   42
+  ],
+  "printed_page": "३४-३५",
+  "uncertain": [],
+  "notes": [
+   "Printed in two places: first half (two lines) on scan p.41 (printed 34), followed by commentary on it; second half with the number on scan p.42 (printed 35) after further commentary. One record.",
+   "Line 3 ends with a line-end hyphen (चतुर्दश-)."
+  ],
+  "footnotes": [],
+  "source_unit_A": 34
+ },
+ {
+  "n": 35,
+  "printed_number": "३२",
+  "kind": "verse",
+  "deva": "परया पश्यन्त्यापि च मध्यमया स्थूलवर्णरूपिण्या । आभिरेकोनपञ्चा-शदक्षरात्मा वैखरी जाता ॥ ३२ ॥",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "३५",
+  "uncertain": [],
+  "notes": [
+   "Line 3 ends with a line-end hyphen (एकोनपञ्चा-)."
+  ],
+  "footnotes": [],
+  "source_unit_A": 35
+ },
+ {
+  "n": 36,
+  "printed_number": "३३",
+  "kind": "verse",
+  "deva": "कादिभिरष्टभिरुपचित-मष्टदलाब्जं च वैखरीवर्गैः ॥ स्वरगणसमुदितमेतद् द्व्यष्टदलाम्भोरुहं च संचिन्त्यम् ॥ ३३ ॥",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "३६",
+  "uncertain": [],
+  "notes": [
+   "sic: the first half ends with a double daṇḍa (॥) where a single daṇḍa is usual; recorded as printed. Crop v33_double_danda.png.",
+   "Line 1 ends with a line-end hyphen (उपचित-); line 3 ends with एतद् printed with virāma, line 4 begins द्व्यष्ट (crop v33_dvyashta.png); kept as two words."
+  ],
+  "footnotes": [],
+  "source_unit_A": 36
+ },
+ {
+  "n": 37,
+  "printed_number": "३४",
+  "kind": "verse",
+  "deva": "बिन्दुत्रयमयतेज-स्त्रितयविकारं च तानि वृत्तानि । भूबिम्बत्रयमेतत् पश्यन्त्यादित्रिमातृविश्रान्ति ॥ ३४ ॥",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "३६-३७",
+  "uncertain": [
+   "पश्यन्त्यादि (supplement page): small specks of ink sit between या and दि at mid-height, looking like a colon or broken daṇḍa; read as print noise (the bilevel image exaggerates specks), not punctuation. Crop supp_p37_pashyantyadi_600dpi.png."
+  ],
+  "notes": [
+   "First half (two lines ending with daṇḍa) at the foot of scan p.43 (printed 36); line 1 ends with a line-end hyphen (तेज-).",
+   "Second half (two lines with the number) from source/supplement_printed_p37.pdf (single page, printed 37, head of page; amendment 1), the only input used for that page. The main scan lacks printed p.37. Line 3 ends with एतत् printed with virāma; kept as a separate word.",
+   "बिम्ब: both labials read as ब (inner diagonal visible) on crop supp_p37_bhubimba_600dpi.png. Crop supp_p37_v34b.png shows both lines.",
+   "Supplement page vs main scan: the same type and setting (identical running head 'श्रीमत्पुण्यानन्दाचार्यविरचितः' and page number ३७, same large root-verse type, rule and small commentary type), but a different copy and a different digitisation: a 1-bit (black/white) 600 ppi CCITT image instead of a 241 ppi colour JPEG photograph. Strokes are heavier and slightly blotchy with ragged edges and isolated specks; fine detail (virāma, ṛ-hook) is legible but thickened. No damage or loss in the verse lines."
+  ],
+  "footnotes": [],
+  "source_unit_A": 37
+ },
+ {
+  "n": 38,
+  "printed_number": "३५",
+  "kind": "verse",
+  "deva": "क्रमणं पदविक्षेपः क्रमोदयस्तेन कथ्यते द्वेधा । आवरणं गुरुपङ्क्ति-द्वयमिदमम्बापदाम्बुजप्रसरम् ॥ ३५ ॥",
+  "scan_page": [
+   44
+  ],
+  "printed_page": "३८",
+  "uncertain": [],
+  "notes": [
+   "At the head of scan p.44 (printed 38), the first page after the missing printed page 37. Line 3 ends with a line-end hyphen (गुरुपङ्क्ति-)."
+  ],
+  "footnotes": [],
+  "source_unit_A": 38
+ },
+ {
+  "n": 39,
+  "printed_number": "३६",
+  "kind": "verse",
+  "deva": "सेयं परा महेशी चक्राकारेण परिणमेत यदा । तद्देहावयवानां परिणतिरावरणदेवताः सर्वाः ॥ ३६ ॥",
+  "scan_page": [
+   44,
+   45
+  ],
+  "printed_page": "३८-३९",
+  "uncertain": [],
+  "notes": [
+   "Split across a page turn: first half at the foot of scan p.44 (printed 38), second half with number at the head of scan p.45 (printed 39); one record."
+  ],
+  "footnotes": [],
+  "source_unit_A": 39
+ },
+ {
+  "n": 40,
+  "printed_number": "३७",
+  "kind": "verse",
+  "deva": "आसीना बिन्दुमये चक्रे सा त्रिपुरसुन्दरी देवी । कामेश्वराङ्कनिलया कलया चन्द्रस्य कल्पितोत्तंसा ॥ ३७ ॥",
+  "scan_page": [
+   45
+  ],
+  "printed_page": "३९",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, 2 and 4 indented."
+  ],
+  "footnotes": [],
+  "source_unit_A": 40
+ },
+ {
+  "n": 41,
+  "printed_number": "३८",
+  "kind": "verse",
+  "deva": "पाशाङ्कुशेक्षुचाप-प्रसूनशरपञ्चकाञ्चितस्वकरा । बालारुणारुणाङ्गी शशिभानुकृशानुलोचनत्रितया ॥ ३८ ॥",
+  "scan_page": [
+   45
+  ],
+  "printed_page": "३९",
+  "uncertain": [],
+  "notes": [
+   "Line 1 ends with a line-end hyphen (चाप-). कृशानु checked on crop v38_krshanu.png; पञ्चकाञ्चित on v38_pancaka.png."
+  ],
+  "footnotes": [],
+  "source_unit_A": 41
+ },
+ {
+  "n": 42,
+  "printed_number": "३९",
+  "kind": "verse",
+  "deva": "तन्मिथुनं गुणभेदाद्-आस्ते बिन्दुत्रयात्मके त्र्यश्रे । कामेश्वरिमित्रेश्वरि-प्रमुखद्वन्द्वत्रयात्मना विततम् ॥ ३९ ॥",
+  "scan_page": [
+   47
+  ],
+  "printed_page": "४१",
+  "uncertain": [],
+  "notes": [
+   "Line 1 ends 'गुणभेदाद्-' with virāma AND a hyphen; per convention the hyphen is kept and joined directly to the next line's first letter (आस्ते). Crop v39_bhedad_tryashre.png.",
+   "Line 3 ends with a line-end hyphen (कामेश्वरिमित्रेश्वरि-). द्वन्द्व read with व in both conjuncts (crop v39_dvandva.png)."
+  ],
+  "footnotes": [],
+  "source_unit_A": 42
+ },
+ {
+  "n": 43,
+  "printed_number": "४०",
+  "kind": "verse",
+  "deva": "वसुकोणनिवासिन्यो यास्ताः संध्यारुणा वशिन्याद्याः । पुर्यष्टकमेवेदं चक्रतनोः संविदात्मनो देव्याः ॥ ४० ॥",
+  "scan_page": [
+   48
+  ],
+  "printed_page": "४२",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, 2 and 4 indented."
+  ],
+  "footnotes": [],
+  "source_unit_A": 43
+ },
+ {
+  "n": 44,
+  "printed_number": "४१",
+  "kind": "verse",
+  "deva": "तद्विषयवृत्तयस्ताः सर्वज्ञादिस्वरूपमापन्नाः । अन्तर्दशारनिलया लसन्ति शरदिन्दुसुन्दराकाराः ॥ ४१ ॥",
+  "scan_page": [
+   49
+  ],
+  "printed_page": "४३",
+  "uncertain": [],
+  "notes": [
+   "तद्विषय: lower member read as व (plain loop); crop v41_tadvishaya.png."
+  ],
+  "footnotes": [],
+  "source_unit_A": 44
+ },
+ {
+  "n": 45,
+  "printed_number": "४२",
+  "kind": "verse",
+  "deva": "तद्बाह्यपङ्क्तिकोणेषु योगिन्यः सर्वसिद्धिदाः पूर्वाः । देवीधीकर्मेन्द्रिय-विषयमय्यो विशदवेशभूषाढ्याः ॥ ४२ ॥",
+  "scan_page": [
+   50
+  ],
+  "printed_page": "४४",
+  "uncertain": [
+   "तद्बाह्य: lower member of the conjunct read as ब (inner diagonal visible), alternative व; crop v42_tadbahya.png.",
+   "देवीधी: the second syllable read as वी (ī-sign whose hook curls over व); a small dark dot near the head of the ī-stroke is taken as a speck, not an anusvāra; crop v42_devyadhi_800dpi.png.",
+   "मय्यो: conjunct read as य्य, alternative ध्य; see comparison crop cmp_dhya_yya_800dpi.png and v42_mayyo_800dpi.png."
+  ],
+  "notes": [
+   "Line 3 ends with a line-end hyphen (देवीधीकर्मेन्द्रिय-). Crop v42_devyadhi.png shows lines 3-4."
+  ],
+  "footnotes": [],
+  "source_unit_A": 45
+ },
+ {
+  "n": 46,
+  "printed_number": "४३",
+  "kind": "verse",
+  "deva": "भुवनारचक्रभवना देवीमनुकरणविवरणस्फुरणाः । संध्यासवर्णवसनाः संचिन्त्याः संप्रदाययोगिन्यः ॥ ४३ ॥",
+  "scan_page": [
+   50
+  ],
+  "printed_page": "४४",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, 2 and 4 indented."
+  ],
+  "footnotes": [],
+  "source_unit_A": 46
+ },
+ {
+  "n": 47,
+  "printed_number": "४४",
+  "kind": "verse",
+  "deva": "अव्यक्तमहदहंकृति-तन्मात्राभीष्टविकृताङ्गनाकाराः । द्विरदच्छदनसरोजे जयन्ति गुप्ततरयोगिनीसंज्ञाः ॥ ४४ ॥",
+  "scan_page": [
+   51
+  ],
+  "printed_page": "४५",
+  "uncertain": [],
+  "notes": [
+   "Line 1 ends with a line-end hyphen (अहंकृति-); crop v44_ahamkrti.png. Crop v44_dvirada.png."
+  ],
+  "footnotes": [],
+  "source_unit_A": 47
+ },
+ {
+  "n": 48,
+  "printed_number": "४५",
+  "kind": "verse",
+  "deva": "भूतानीन्द्रियदशकं मनश्च देव्या विकारषोडशकम् । कामाकर्षिण्यादि-स्वरूपतः षोडशारमध्यास्ते ॥ ४५ ॥",
+  "scan_page": [
+   52
+  ],
+  "printed_page": "४६",
+  "uncertain": [],
+  "notes": [
+   "Line 3 ends with a line-end hyphen (कामाकर्षिण्यादि-). षोडशारमध्यास्ते: here the conjunct after म is the rounded half-ध form (ध्या), unlike the य्य of verses 17, 42, 46; crop v45_shodasha.png."
+  ],
+  "footnotes": [],
+  "source_unit_A": 48
+ },
+ {
+  "n": 49,
+  "printed_number": "४६",
+  "kind": "verse",
+  "deva": "मुद्रास्त्रिखण्डया सह संविन्मय्यः समुच्छ्रिताः सर्वाः । आदिमहीगृहवासा भासा बालार्ककान्तिभिः सदृशाः । ४६ ।",
+  "scan_page": [
+   52
+  ],
+  "printed_page": "४६",
+  "uncertain": [],
+  "notes": [
+   "sic: the verse number is enclosed in single daṇḍas ('।४६।') instead of the usual double daṇḍas; recorded as printed (crop v46_single_dandas.png).",
+   "संविन्मय्यः read with the य्य form (crop v46_samvin.png). Crop v46_mudra.png shows line 1."
+  ],
+  "footnotes": [],
+  "source_unit_A": 49
+ },
+ {
+  "n": 50,
+  "printed_number": "४७",
+  "kind": "verse",
+  "deva": "आधारनवकस्था नवचक्रत्वेन परिणतिं याताः । नवनाथशक्तयोऽपि च मुद्राकारेण ताश्चक्रे ॥ ४७ ॥",
+  "scan_page": [
+   53
+  ],
+  "printed_page": "४७",
+  "uncertain": [],
+  "notes": [
+   "A footnote asterisk is printed before मुद्राकारेण at the start of line 4 (crop v47_footnote_marker_800dpi.png); kept in deva as '*' attached to the word. Crop v47_lines34.png.",
+   "established d004: B -> मुद्राकारेण; scan p.53, verse 47: the printed asterisk over मुद्राकारेण is a footnote marker, not part of the text; the marker and the footnote are recorded in the unit's footnotes field (both passes agree on the footnote text)"
+  ],
+  "footnotes": [
+   "Marker * (before मुद्राकारेण); footnote at the foot of scan p.53 (printed 47), two lines below a rule: '*मोचयन्ति ग्रहादिभ्यः पाशौघान्द्रावयन्ति च । मोचनं द्रावणं यस्मान्मुद्रास्ताः परिकीर्तिताः ॥' (in पाशौघान् the third syllable read as घा, alternative वा; crop fn_p53_footnote.png)."
+  ],
+  "source_unit_A": 50
+ },
+ {
+  "n": 51,
+  "printed_number": "४८",
+  "kind": "verse",
+  "deva": "अस्यास्त्वगादिसप्तक-माकारश्चैवमष्टकं स्पष्टम् । ब्राह्म्यादिमातृरूपं मध्यमभूबिम्बमेतदध्यास्ते ॥ ४८ ॥",
+  "scan_page": [
+   54
+  ],
+  "printed_page": "४८",
+  "uncertain": [
+   "ब्राह्म्यादि: the conjunct inside ह read as ह्म (a looped stroke inside the bowl), followed by a full या; alternative ह्य (ब्राह्यादि). Crop v48_brahmyadi_800dpi.png."
+  ],
+  "notes": [
+   "Line 1 ends with a line-end hyphen (सप्तक-); crop v48_saptaka_shcaivam.png. Crop v48_brahmyadi.png shows lines 3-4."
+  ],
+  "footnotes": [],
+  "source_unit_A": 51
+ },
+ {
+  "n": 52,
+  "printed_number": "४९",
+  "kind": "verse",
+  "deva": "अणिमादिभूतयोऽस्याः स्वीकृतकमनीयकामिनीरूपाः । विद्यान्तरगुणभावेन फलभूता भूनिकेतनगाः ॥ ४९ ॥",
+  "scan_page": [
+   54
+  ],
+  "printed_page": "४८",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, 2 and 4 indented. Crop v49_vidyantara.png."
+  ],
+  "footnotes": [],
+  "source_unit_A": 52
+ },
+ {
+  "n": 53,
+  "printed_number": "५०",
+  "kind": "verse",
+  "deva": "परमानन्दानुभवः परमगुरुनिर्विशेषबिन्द्वात्मा । स पुनः क्रमेणाभिन्नः कामेशत्वं ययौ चिद्विमर्शरूपम् ॥ ५० ॥",
+  "scan_page": [
+   55,
+   58
+  ],
+  "printed_page": "४९",
+  "uncertain": [
+   "बिन्द्वात्मा: lower member read as व (plain loop); crop v50_bindvatma.png."
+  ],
+  "notes": [
+   "Printed page 49 appears twice in the scan, as scan p.55 and again as scan p.58 (same impression, photographed twice); both images read and agree. Read mainly from scan p.55. Crop v50_kameshatvam.png.",
+   "The commentary on this verse on the same page breaks off in printed rows of dots (a lacuna in the commentary, not transcribed)."
+  ],
+  "footnotes": [],
+  "source_unit_A": 53
+ },
+ {
+  "n": 54,
+  "printed_number": "५१",
+  "kind": "verse",
+  "deva": "आसीनः श्रीपीठे कृतयुगकाले गुरुः शिवो विद्याम् । तस्यै ददौ स्वशक्त्यै कामेश्वर्यै विमर्शरूपिण्यै ॥ ५१ ॥",
+  "scan_page": [
+   55,
+   58
+  ],
+  "printed_page": "४९",
+  "uncertain": [],
+  "notes": [
+   "On printed page 49, present twice in the scan (scan pp.55 and 58), both read and agreeing. No commentary follows this verse or verses 52-55: from here to the end the root verses follow one another separated only by rules."
+  ],
+  "footnotes": [],
+  "source_unit_A": 54
+ },
+ {
+  "n": 55,
+  "printed_number": "५२",
+  "kind": "verse",
+  "deva": "सापीशा मित्रेश-मुख्यान्स्वांशाञ्जेष्ठमध्यमालाख्यान् । चित्प्राणविषयरूपां-स्त्रेतादियुगादिकारणत्रिगुरून् ॥ ५२ ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "५०",
+  "uncertain": [],
+  "notes": [
+   "Lines 1 and 3 end with line-end hyphens (मित्रेश-, रूपां-). Crop v52_citprana.png.",
+   "established d005: B -> मित्रेश-मुख्यान्स्वांशाञ्जेष्ठमध्यमालाख्यान्; scan p.59, verse 52: the print has ञ्जे with no य-stroke (स्वांशाञ्जेष्ठ-), sic (expected -ञ्ज्येष्ठ-); pass A had normalised it"
+  ],
+  "footnotes": [],
+  "source_unit_A": 55
+ },
+ {
+  "n": 56,
+  "printed_number": "५३",
+  "kind": "verse",
+  "deva": "बीजत्रितयाधिपतीन् परीक्ष्य विद्यां प्रकाशयामास । एतैरोघत्रितयम् अनुग्रहीतुं गुरुक्रमो गदितः ॥ ५३ ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "५०",
+  "uncertain": [],
+  "notes": [
+   "Line 1 ends with पतीन् and line 3 with त्रितयम् (both with virāma); kept as separate words. Crops v53_etair.png."
+  ],
+  "footnotes": [],
+  "source_unit_A": 56
+ },
+ {
+  "n": 57,
+  "printed_number": "५४",
+  "kind": "verse",
+  "deva": "उदितः पुण्यानन्दा-दिति कामकलाङ्गनाविलासोऽयम् । परमशिवभुजङ्गपाशा-कर्षितचित्ताय कल्पते नित्यम् ॥ ५४ ॥",
+  "scan_page": [
+   59
+  ],
+  "printed_page": "५०",
+  "uncertain": [],
+  "notes": [
+   "Lines 1 and 3 end with line-end hyphens (पुण्यानन्दा-, पाशा-). Crop v54_bhujanga.png."
+  ],
+  "footnotes": [],
+  "source_unit_A": 57
+ },
+ {
+  "n": 58,
+  "printed_number": "५५",
+  "kind": "verse",
+  "deva": "चित्तान्तरङ्गचपल-तृष्णासलिलप्रपञ्चवाराशेः । यदनुग्रहेण तीर्ण-स्तस्मै श्रीनाथनाविकाय नमः ॥ ५५ ॥",
+  "scan_page": [
+   59,
+   60
+  ],
+  "printed_page": "५०-५१",
+  "uncertain": [],
+  "notes": [
+   "Split across a page turn: first half at the foot of scan p.59 (printed 50), second half with number at the head of scan p.60 (printed 51); one record. Lines 1 and 3 end with line-end hyphens (चपल-, तीर्ण-). Crops v55_prapanca.png, v55_tirna.png.",
+   "After this verse, between rules, three full rows of printed dots (about 48 dots each, counted by script on the 300 dpi image) stand before the colophon; recorded here as layout, not transcribed as a unit."
+  ],
+  "footnotes": [],
+  "source_unit_A": 58
+ },
+ {
+  "n": 59,
+  "printed_number": null,
+  "kind": "colophon",
+  "deva": "इति श्रीपुण्यानन्दयतिविरचितः कामकलाविलासः समाप्तः ॥",
+  "scan_page": [
+   60
+  ],
+  "printed_page": "५१",
+  "uncertain": [
+   "इति: the first letter is a slightly damaged इ with a speck below it (not a ड़); crop colophon_iti_800dpi.png."
+  ],
+  "notes": [
+   "Printed in smaller type between rules. Two spaces are printed between विरचितः and कामकलाविलासः; normalised to one. Crops colophon.png, colophon_samapta_800dpi.png.",
+   "Omitted after the colophon: the editor's closing verses numbered १ and २ (scan p.60, printed 51) and ३ ending '॥ तिलकम् ॥' with the benedictions 'श्रीशिवार्पणमस्तु ॥' and 'शुभमस्तु साधकपाठकश्रोतॄणाम् ॥' (printed 52, photographed twice: scan pp.56 and 61). Scan pp.57 and 62 are the same blank end leaf photographed twice; scan pp.56-57 are out-of-order duplicates of pp.61-62."
+  ],
+  "footnotes": [],
+  "source_unit_A": 59
+ }
+]
