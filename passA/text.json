@@ -495,5 +495,71 @@
    "Line 3 ends with a line-end hyphen (भेद-). हेतुहेतुमदभीष्टम् printed with full द before भी (crop v28_hetuhetumad.png)."
   ],
   "footnotes": []
+ },
+ {
+  "n": 32,
+  "printed_number": "२९",
+  "kind": "verse",
+  "deva": "श-ष-स-पवर्गमयं तद्वसुकोणं मध्यकोणविस्तारः । नवकोणं मध्यं चे-त्यस्मिंश्चिद्दीपदीपिके दशके ॥ २९ ॥",
+  "scan_page": [
+   40
+  ],
+  "printed_page": "३३",
+  "uncertain": [
+   "तद्वसुकोणं: lower member read as व (plain loop); crop v29_tadvasu.png."
+  ],
+  "notes": [
+   "Printed compound hyphens in श-ष-स-पवर्गमयं kept; line 3 ends with a line-end hyphen (चे-). त्यस्मिंश्चिद्दीपदीपिके checked on crop v29_cidd.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 33,
+  "printed_number": "३०",
+  "kind": "verse",
+  "deva": "तच्छायाद्वितयमिदं दशारचक्रद्वयात्मना विततम् । त-ट-च-कवर्गचतुष्टय-विलसनविस्पष्टकोणविस्तारम् ॥ ३० ॥",
+  "scan_page": [
+   40,
+   41
+  ],
+  "printed_page": "३३-३४",
+  "uncertain": [],
+  "notes": [
+   "Printed in two places: first half (two lines, ending with daṇḍa) at the foot of scan p.40 (printed 33); commentary on it at the head of scan p.41 (printed 34); second half with the number further down scan p.41. One record.",
+   "Line 3 'त-ट-च-कवर्गचतुष्टय-' has printed compound hyphens and a line-end hyphen; kept."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 34,
+  "printed_number": "३१",
+  "kind": "verse",
+  "deva": "एतच्चतुष्कप्रभया समुपेतं दशारपरिणामः । आदिस्वरचतुर्दश-वर्णमयाश्रं चतुर्दशारमभूत् ॥ ३१ ॥",
+  "scan_page": [
+   41,
+   42
+  ],
+  "printed_page": "३४-३५",
+  "uncertain": [],
+  "notes": [
+   "Printed in two places: first half (two lines) on scan p.41 (printed 34), followed by commentary on it; second half with the number on scan p.42 (printed 35) after further commentary. One record.",
+   "Line 3 ends with a line-end hyphen (चतुर्दश-)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 35,
+  "printed_number": "३२",
+  "kind": "verse",
+  "deva": "परया पश्यन्त्यापि च मध्यमया स्थूलवर्णरूपिण्या । आभिरेकोनपञ्चा-शदक्षरात्मा वैखरी जाता ॥ ३२ ॥",
+  "scan_page": [
+   42
+  ],
+  "printed_page": "३५",
+  "uncertain": [],
+  "notes": [
+   "Line 3 ends with a line-end hyphen (एकोनपञ्चा-)."
+  ],
+  "footnotes": []
  }
 ]
