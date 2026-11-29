@@ -577,5 +577,66 @@
    "Split across a page break with the second page missing from the main scan. First half (two lines ending with a daṇḍa) at the foot of printed p. 36 (scan 43, crop b_v34_p36). Second half (two lines with the number) at the head of printed p. 37, read from source/supplement_printed_p37.pdf (Amendment 1; crop b_v34_sup_p37). scan_page lists only the main-scan page; the supplement page has no number in scan.pdf. No commentary intervenes (the commentary on verse 34 follows on p. 37 and closes with ॥ ३४ ॥). Line 1 ends with a hyphen; line 3 ends with त् (virāma) and no hyphen."
   ],
   "footnotes": []
+ },
+ {
+  "n": 38,
+  "printed_number": "३५",
+  "kind": "verse",
+  "deva": "क्रमणं पदविक्षेपः क्रमोदयस्तेन कथ्यते द्वेधा । आवरणं गुरुपङ्क्ति-द्वयमिदमम्बापदाम्बुजप्रसरम् ॥ ३५ ॥",
+  "scan_page": [
+   44
+  ],
+  "printed_page": "38",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines at the head of printed p. 38 (scan 44), complete on that page (the supplement page, printed 37, ends with commentary and a rule; nothing of verse 35 is on it). Line 3 ends with a hyphen. Crop b_v35."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 39,
+  "printed_number": "३६",
+  "kind": "verse",
+  "deva": "सेयं परा महेशी चक्राकारेण परिणमेत यदा । तद्देहावयवानां परिणतिरावरणदेवताः सर्वाः ॥ ३६ ॥",
+  "scan_page": [
+   44,
+   45
+  ],
+  "printed_page": "38-39",
+  "uncertain": [],
+  "notes": [
+   "Split across pages: first half (two lines ending with a daṇḍa) at the foot of printed p. 38 (scan 44, crop b_v36_p38), second half (two lines with the number) at the head of printed p. 39 (scan 45, crop b_v36_v38). No commentary intervenes. परिणमेत as printed."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 40,
+  "printed_number": "३७",
+  "kind": "verse",
+  "deva": "आसीना बिन्दुमये चक्रे सा त्रिपुरसुन्दरी देवी । कामेश्वराङ्कनिलया कलया चन्द्रस्य कल्पितोत्तंसा ॥ ३७ ॥",
+  "scan_page": [
+   45
+  ],
+  "printed_page": "39",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines (crop b_v36_v38). Number printed ॥३७॥ without inner spaces."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 41,
+  "printed_number": "३८",
+  "kind": "verse",
+  "deva": "पाशाङ्कुशेक्षुचाप-प्रसूनशरपञ्चकाञ्चितस्वकरा । बालारुणारुणाङ्गी शशिभानुकृशानुलोचनत्रितया ॥ ३८ ॥",
+  "scan_page": [
+   45
+  ],
+  "printed_page": "39",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines; line 1 ends with a hyphen (crop b_v38)."
+  ],
+  "footnotes": []
  }
 ]
