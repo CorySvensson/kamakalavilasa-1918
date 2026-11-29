@@ -561,5 +561,97 @@
    "Line 3 ends with a line-end hyphen (एकोनपञ्चा-)."
   ],
   "footnotes": []
+ },
+ {
+  "n": 36,
+  "printed_number": "३३",
+  "kind": "verse",
+  "deva": "कादिभिरष्टभिरुपचित-मष्टदलाब्जं च वैखरीवर्गैः ॥ स्वरगणसमुदितमेतद् द्व्यष्टदलाम्भोरुहं च संचिन्त्यम् ॥ ३३ ॥",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "३६",
+  "uncertain": [],
+  "notes": [
+   "sic: the first half ends with a double daṇḍa (॥) where a single daṇḍa is usual; recorded as printed. Crop v33_double_danda.png.",
+   "Line 1 ends with a line-end hyphen (उपचित-); line 3 ends with एतद् printed with virāma, line 4 begins द्व्यष्ट (crop v33_dvyashta.png); kept as two words."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 37,
+  "printed_number": null,
+  "kind": "verse",
+  "deva": "बिन्दुत्रयमयतेज-स्त्रितयविकारं च तानि वृत्तानि ।",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "३६",
+  "uncertain": [],
+  "notes": [
+   "First half only (two lines ending with daṇḍa) at the foot of scan p.43 (printed 36); evidently the first half of verse ३४. The scan has no printed page 37: scan p.43 is printed 36 and scan p.44 is printed 38 (both even-page running heads checked), so the second half of this verse, its number, and the commentary on it are not in the scan. Line 1 ends with a line-end hyphen (तेज-)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 38,
+  "printed_number": "३५",
+  "kind": "verse",
+  "deva": "क्रमणं पदविक्षेपः क्रमोदयस्तेन कथ्यते द्वेधा । आवरणं गुरुपङ्क्ति-द्वयमिदमम्बापदाम्बुजप्रसरम् ॥ ३५ ॥",
+  "scan_page": [
+   44
+  ],
+  "printed_page": "३८",
+  "uncertain": [],
+  "notes": [
+   "At the head of scan p.44 (printed 38), the first page after the missing printed page 37. Line 3 ends with a line-end hyphen (गुरुपङ्क्ति-)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 39,
+  "printed_number": "३६",
+  "kind": "verse",
+  "deva": "सेयं परा महेशी चक्राकारेण परिणमेत यदा । तद्देहावयवानां परिणतिरावरणदेवताः सर्वाः ॥ ३६ ॥",
+  "scan_page": [
+   44,
+   45
+  ],
+  "printed_page": "३८-३९",
+  "uncertain": [],
+  "notes": [
+   "Split across a page turn: first half at the foot of scan p.44 (printed 38), second half with number at the head of scan p.45 (printed 39); one record."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 40,
+  "printed_number": "३७",
+  "kind": "verse",
+  "deva": "आसीना बिन्दुमये चक्रे सा त्रिपुरसुन्दरी देवी । कामेश्वराङ्कनिलया कलया चन्द्रस्य कल्पितोत्तंसा ॥ ३७ ॥",
+  "scan_page": [
+   45
+  ],
+  "printed_page": "३९",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, 2 and 4 indented."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 41,
+  "printed_number": "३८",
+  "kind": "verse",
+  "deva": "पाशाङ्कुशेक्षुचाप-प्रसूनशरपञ्चकाञ्चितस्वकरा । बालारुणारुणाङ्गी शशिभानुकृशानुलोचनत्रितया ॥ ३८ ॥",
+  "scan_page": [
+   45
+  ],
+  "printed_page": "३९",
+  "uncertain": [],
+  "notes": [
+   "Line 1 ends with a line-end hyphen (चाप-). कृशानु checked on crop v38_krshanu.png; पञ्चकाञ्चित on v38_pancaka.png."
+  ],
+  "footnotes": []
  }
 ]
