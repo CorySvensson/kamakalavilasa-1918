@@ -241,5 +241,74 @@
    "Four printed lines. Internal hyphens printed in शब्द-स्पर्शौ and रस-गन्धौ; after the hyphen in शब्द-स्पर्शौ there is a slight gap, read as no space."
   ],
   "footnotes": []
+ },
+ {
+  "n": 17,
+  "printed_number": "१६",
+  "kind": "verse",
+  "deva": "पञ्चदशाक्षररूपा नित्या चैषा हि भौतिकाभिमता । नित्याः शब्दादिगुण-प्रभेदभिन्नास्तथानया व्याप्ताः ॥ १६ ॥",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "18",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines; line 3 ends with a hyphen."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 18,
+  "printed_number": "१७",
+  "kind": "verse",
+  "deva": "नित्यास्तिथ्याकारा-स्तिथयश्च शिवशक्तिसमरसाकाराः । दिवसनिशामय्यस्ताः श्रीवर्णास्तेऽपि तद्द्वयीरूपाः ॥ १७ ॥",
+  "scan_page": [
+   25,
+   26
+  ],
+  "printed_page": "18-19",
+  "uncertain": [
+   "मय्य in दिवसनिशामय्यस्ताः: read य्य (half-य joined to य); alternative ध्य; the left element lacks the closed top loop of ध (crop b_v17_mayya).",
+   "द्द्व in तद्द्वयीरूपाः: a taller stacked glyph than the plain द्व of तद्वत् (v. 11), with an extra element between द and व, read द्द्व; alternative द्व (तद्वयीरूपाः) (crops b_v17_tadvayi, b_v17_tadvayi_vs_v11_tadvat)."
+  ],
+  "notes": [
+   "Split across pages: first half (two lines, ending with a daṇḍa) at the foot of printed p. 18 (scan 25, crop b_v17_p25), second half (two lines with the number) at the head of printed p. 19 (scan 26, crop b_v17_p26_l1). No commentary intervenes. Line 1 ends with a hyphen."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 19,
+  "printed_number": "१८",
+  "kind": "verse",
+  "deva": "स्वर-व्यञ्जन-बिन्दुत्रय-समंष्टिभेदैर्विभाविताकारा । षट्त्रिंशत्तत्त्वात्मा तत्त्वातीता च केवला विद्या ॥ १८ ॥",
+  "scan_page": [
+   27,
+   28
+  ],
+  "printed_page": "20-21",
+  "uncertain": [
+   "समंष्टि: a clear dot (anusvāra) stands over म, giving समंष्टि; recorded as printed (sic, for समष्टि); it could be a stray mark, but it is as solid and round as an anusvāra (crops b_v18_samasti, b_v18_samasti_zoom).",
+   "भेदैर्वि: a small dot also stands just left of the reph over वि; read as part of the reph or a speck, not recorded (alternative भेदैर्विं)."
+  ],
+  "notes": [
+   "Split across pages: first half (two lines, ending with a daṇḍa) at the foot of printed p. 20 (scan 27), second half (two lines with the number) at the head of printed p. 21 (scan 28). No commentary intervenes. Line 1 ends with a hyphen after printed internal hyphens.",
+   "sic: समंष्टि as printed (anusvāra over म)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 20,
+  "printed_number": "१९",
+  "kind": "verse",
+  "deva": "विद्यापि तादृगात्मा सूक्ष्मा सा त्रिपुरसुन्दरी देवी । विद्यावेद्यात्मकयो-रत्यन्ताभेदमामनन्त्यार्याः ॥ १९ ॥",
+  "scan_page": [
+   28
+  ],
+  "printed_page": "21",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines directly after verse 18 (rule between); line 3 ends with a hyphen."
+  ],
+  "footnotes": []
  }
 ]
