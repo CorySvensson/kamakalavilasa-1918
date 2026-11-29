@@ -729,7 +729,7 @@
   ],
   "printed_page": "45",
   "uncertain": [
-   "विकृता: the sign under क read as the ṛ-hook (कृ); its shape is close to a subscript त, alternative विक्ता (crop b_v44_vikrta_zoom)."
+   "विकृता: the sign under क read as the ṛ-hook (कृ); its shape is close to a subscript त, alternative विक्ता (crop b_v44_vikrta_zoom). The same glyph shape occurs in स्वीकृत (verse 49, crop b_v49), which supports कृ."
   ],
   "notes": [
    "Four printed lines at the foot of the page; line 1 ends with a hyphen. Crop b_v44."
@@ -766,6 +766,53 @@
   "notes": [
    "Four printed lines at the foot of the page (crop b_v46).",
    "sic: the number is printed between single daṇḍas, '।४६।' (no space before the first), not double; recorded as printed."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 50,
+  "printed_number": "४७",
+  "kind": "verse",
+  "deva": "आधारनवकस्था नवचक्रत्वेन परिणतिं याताः । नवनाथशक्तयोऽपि च मुद्राकारेण ताश्चक्रे ॥ ४७ ॥",
+  "scan_page": [
+   53
+  ],
+  "printed_page": "47",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines at the head of the page. A small asterisk stands above the first letter of मुद्राकारेण (line 4), keyed to the footnote at the foot of the same page (crop b_v47_marker); the asterisk is not included in deva. The commentary closes with the joint marker ॥ ४६ ॥ ४७ ॥."
+  ],
+  "footnotes": [
+   "* (above मुद्राकारेण): मोचयन्ति ग्रहादिभ्यः पाशौघान्द्रावयन्ति च । मोचनं द्रावणं यस्मान्मुद्रास्ताः परिकीर्तिताः ॥ (two lines in footnote type below a rule; crop b_v47_footnote)"
+  ]
+ },
+ {
+  "n": 51,
+  "printed_number": "४८",
+  "kind": "verse",
+  "deva": "अस्यास्त्वगादिसप्तक-माकारश्चैवमष्टकं स्पष्टम् । ब्राह्म्यादिमातृरूपं मध्यमभूबिम्बमेतदध्यास्ते ॥ ४८ ॥",
+  "scan_page": [
+   54
+  ],
+  "printed_page": "48",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines at the head of the page; line 1 ends with a hyphen. ब्राह्म्या: conjunct ह्म with य (crop b_v48). मध्यम and अध्यास्ते with ध्य (crop b_v48_l4). Wide space before the number."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 52,
+  "printed_number": "४९",
+  "kind": "verse",
+  "deva": "अणिमादिभूतयोऽस्याः स्वीकृतकमनीयकामिनीरूपाः । विद्यान्तरगुणभावेन फलभूता भूनिकेतनगाः ॥ ४९ ॥",
+  "scan_page": [
+   54
+  ],
+  "printed_page": "48",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines (crops b_v49, b_v49_l4). Avagraha printed in योऽस्याः."
   ],
   "footnotes": []
  }
