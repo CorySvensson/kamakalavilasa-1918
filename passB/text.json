@@ -1,0 +1,94 @@
+[
+ {
+  "n": 1,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "अथ कामकलाविलासः श्रीमत्पुण्यानन्दाचार्यविरचितः ।",
+  "scan_page": [
+   9
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [
+   "Title block on the first text page: 'अथ' (small, centred), title in display type, then the attribution line. Lines joined with one space.",
+   "Omitted: the invocation line printed above the title between ornaments ('ओं नमः शिवाय ...'), and the commentator's opening verse below the attribution rule (commentary-size type, not root type).",
+   "Printed page number is not shown on this page; 1 inferred from the following page being printed 2."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 2,
+  "printed_number": "१",
+  "kind": "verse",
+  "deva": "सकलभुवनोदयस्थिति- लयमयलीलाविनोदनोद्युक्तः । अन्तर्लीनविमर्शः पातु महेशः प्रकाशमात्रतनुः ॥ १ ॥",
+  "scan_page": [
+   9
+  ],
+  "printed_page": "1",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen. Double daṇḍa printed as two single strokes; given as ॥."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 3,
+  "printed_number": "२",
+  "kind": "verse",
+  "deva": "सा जयति शक्तिराद्या निजसुखमयनित्यनिरुपमाकारा । भाविचराचरबीजं शिवरूपविमर्शनिर्मलादर्शः ॥ २ ॥",
+  "scan_page": [
+   11
+  ],
+  "printed_page": "3",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines between horizontal rules."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 4,
+  "printed_number": "३",
+  "kind": "verse",
+  "deva": "स्फुटशिवशक्तिसमागम- बीजाङ्कुररूपिणी पराशक्तिः । अणुतररूपानुत्तर- विमर्शलिपिलक्ष्यविग्रहा भाति ॥ ३ ॥",
+  "scan_page": [
+   12
+  ],
+  "printed_page": "4",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines; lines 1 and 3 end with a hyphen."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 5,
+  "printed_number": "४",
+  "kind": "verse",
+  "deva": "परशिवरविकरनिकरे प्रतिफलति विमर्शदर्पणे विशदे । प्रतिरुचिरुचिरे कुड्ये चित्तमये निविशते महाबिन्दुः ॥ ४ ॥",
+  "scan_page": [
+   14
+  ],
+  "printed_page": "6",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines. Verse number printed without inner spaces (॥४॥); normalised to the spaced form, as for all numbers."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 6,
+  "printed_number": "५",
+  "kind": "verse",
+  "deva": "चित्तमयोऽहंकारः सुव्यक्ताहार्णसमरसाकारः । शिवशक्तिमिथुनपिण्डः कवलीकृतभुवनमण्डलो जयति ॥ ५ ॥",
+  "scan_page": [
+   15
+  ],
+  "printed_page": "7",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines at the foot of the page. Avagraha printed in चित्तमयोऽहंकारः."
+  ],
+  "footnotes": []
+ }
+]
