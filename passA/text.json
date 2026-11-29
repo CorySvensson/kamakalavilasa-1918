@@ -270,14 +270,14 @@
   "n": 18,
   "printed_number": "१७",
   "kind": "verse",
-  "deva": "नित्यास्तिथ्याकारा-स्तिथयश्च शिवशक्तिसमरसाकाराः । दिवसनिशामध्यस्ताः श्रीवर्णास्तेऽपि तद्द्वयीरूपाः ॥ १७ ॥",
+  "deva": "नित्यास्तिथ्याकारा-स्तिथयश्च शिवशक्तिसमरसाकाराः । दिवसनिशामय्यस्ताः श्रीवर्णास्तेऽपि तद्द्वयीरूपाः ॥ १७ ॥",
   "scan_page": [
    25,
    26
   ],
   "printed_page": "१८-१९",
   "uncertain": [
-   "मध्यस्ताः: the conjunct after म read as ध्य (half-ध with its top-left hook, then य); alternative य्य (मय्यस्ताः). Crops v17_madhya_dvayi.png, v17_madhya_800dpi.png.",
+   "मय्यस्ताः: the conjunct after म read as य्य (half-य with a sharp hooked top, matching the य्य of विषयमय्यो in verse 42), not ध्य (the half-ध of मध्यं in verse 22 has a rounded double bump); comparison crop cmp_dhya_yya_800dpi.png (left: मध्यं v.22; centre: मय्यो v.42; right: this word). Alternative ध्य (मध्यस्ताः). Crops v17_madhya_dvayi.png, v17_madhya_800dpi.png. Revised from an initial ध्य reading after the comparison.",
    "तद्द्वयीरूपाः: the stacked conjunct read as द over द्व (lower member has a loop and a tail, unlike the plain द्व of तद्वच्च in verse 14); alternative तद्वयी. Crop v17_dvayi_800dpi.png."
   ],
   "notes": [
@@ -682,6 +682,70 @@
   "uncertain": [],
   "notes": [
    "Four printed lines, 2 and 4 indented."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 44,
+  "printed_number": "४१",
+  "kind": "verse",
+  "deva": "तद्विषयवृत्तयस्ताः सर्वज्ञादिस्वरूपमापन्नाः । अन्तर्दशारनिलया लसन्ति शरदिन्दुसुन्दराकाराः ॥ ४१ ॥",
+  "scan_page": [
+   49
+  ],
+  "printed_page": "४३",
+  "uncertain": [],
+  "notes": [
+   "तद्विषय: lower member read as व (plain loop); crop v41_tadvishaya.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 45,
+  "printed_number": "४२",
+  "kind": "verse",
+  "deva": "तद्बाह्यपङ्क्तिकोणेषु योगिन्यः सर्वसिद्धिदाः पूर्वाः । देवीधीकर्मेन्द्रिय-विषयमय्यो विशदवेशभूषाढ्याः ॥ ४२ ॥",
+  "scan_page": [
+   50
+  ],
+  "printed_page": "४४",
+  "uncertain": [
+   "तद्बाह्य: lower member of the conjunct read as ब (inner diagonal visible), alternative व; crop v42_tadbahya.png.",
+   "देवीधी: the second syllable read as वी (ī-sign whose hook curls over व); a small dark dot near the head of the ī-stroke is taken as a speck, not an anusvāra; crop v42_devyadhi_800dpi.png.",
+   "मय्यो: conjunct read as य्य, alternative ध्य; see comparison crop cmp_dhya_yya_800dpi.png and v42_mayyo_800dpi.png."
+  ],
+  "notes": [
+   "Line 3 ends with a line-end hyphen (देवीधीकर्मेन्द्रिय-). Crop v42_devyadhi.png shows lines 3-4."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 46,
+  "printed_number": "४३",
+  "kind": "verse",
+  "deva": "भुवनारचक्रभवना देवीमनुकरणविवरणस्फुरणाः । संध्यासवर्णवसनाः संचिन्त्याः संप्रदाययोगिन्यः ॥ ४३ ॥",
+  "scan_page": [
+   50
+  ],
+  "printed_page": "४४",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, 2 and 4 indented."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 47,
+  "printed_number": "४४",
+  "kind": "verse",
+  "deva": "अव्यक्तमहदहंकृति-तन्मात्राभीष्टविकृताङ्गनाकाराः । द्विरदच्छदनसरोजे जयन्ति गुप्ततरयोगिनीसंज्ञाः ॥ ४४ ॥",
+  "scan_page": [
+   51
+  ],
+  "printed_page": "४५",
+  "uncertain": [],
+  "notes": [
+   "Line 1 ends with a line-end hyphen (अहंकृति-); crop v44_ahamkrti.png. Crop v44_dvirada.png."
   ],
   "footnotes": []
  }
