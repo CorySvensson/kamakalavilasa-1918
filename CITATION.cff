@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this transcription, please cite it as below."
+title: "Kāmakalāvilāsa of Puṇyānanda, root verses: the 1918 Kashmir Series print (KSTS XII), clean-room transcription with audit trail"
+version: "0.9"
+date-released: "2026-11-29"
+license: CC-BY-4.0
+authors:
+  - family-names: Svensson
+    given-names: Cory
+    email: C.J.Svensson@proton.me
+type: dataset
+keywords: [Sanskrit, Kāmakalāvilāsa, Puṇyānanda, Śrīvidyā, transcription, Kashmir Series of Texts and Studies]
