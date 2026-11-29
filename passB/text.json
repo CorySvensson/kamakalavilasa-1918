@@ -638,5 +638,52 @@
    "Four printed lines; line 1 ends with a hyphen (crop b_v38)."
   ],
   "footnotes": []
+ },
+ {
+  "n": 42,
+  "printed_number": "३९",
+  "kind": "verse",
+  "deva": "तन्मिथुनं गुणभेदाद्-आस्ते बिन्दुत्रयात्मके त्र्यश्रे । कामेश्वरिमित्रेश्वरि-प्रमुखद्वन्द्वत्रयात्मना विततम् ॥ ३९ ॥",
+  "scan_page": [
+   47
+  ],
+  "printed_page": "41",
+  "uncertain": [
+   "त्र्यश्रे: the first glyph is a half-form joined to य by the headline, shaped somewhat like an avagraha (ऽ); read as half त्र (त्र्यश्रे); alternative ऽयश्रे (avagraha), but the glyph carries a headline and is taller than the avagraha elsewhere in root type (crop b_v39_tryasre_zoom)."
+  ],
+  "notes": [
+   "Four printed lines. Line 1 ends with द् (virāma) followed by a printed hyphen (crop b_v39_bhedad_zoom); kept as 'द्-' joined to the next line. Line 3 ends with a hyphen. Number printed ॥३९॥. Crop b_v39_l1l2."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 43,
+  "printed_number": "४०",
+  "kind": "verse",
+  "deva": "वसुकोणनिवासिन्यो यास्ताः संध्यारुणा वशिन्याद्याः । पुर्यष्टकमेवेदं चक्रतनोः संविदात्मनो देव्याः ॥ ४० ॥",
+  "scan_page": [
+   48
+  ],
+  "printed_page": "42",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines. Number printed ॥४०॥."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 44,
+  "printed_number": "४१",
+  "kind": "verse",
+  "deva": "तद्विषयवृत्तयस्ताः सर्वज्ञादिस्वरूपमापन्नाः । अन्तर्दशारनिलया लसन्ति शरदिन्दुसुन्दराकाराः ॥ ४१ ॥",
+  "scan_page": [
+   49
+  ],
+  "printed_page": "43",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines (crop b_v41). Number printed ॥४१॥."
+  ],
+  "footnotes": []
  }
 ]
