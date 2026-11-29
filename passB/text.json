@@ -166,5 +166,80 @@
    "Four printed lines; line 1 ends with a hyphen, line 2 has printed internal hyphens."
   ],
   "footnotes": []
+ },
+ {
+  "n": 12,
+  "printed_number": "११",
+  "kind": "verse",
+  "deva": "बिन्दुद्वितयं यद्वद् भेदविहीनं परस्परं तद्वत् । विद्यादेवतयोरपि न भेदलेशोऽस्ति वेद्यवेदकयोः ॥ ११ ॥",
+  "scan_page": [
+   22
+  ],
+  "printed_page": "15",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines at the head of the page. Conjunct द्व in यद्वद् and तद्वत् (single stacked glyph, compared in cmp_v11_tadvat_zoom)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 13,
+  "printed_number": "१२",
+  "kind": "verse",
+  "deva": "वागर्थौ नित्ययुक्तौ परस्परं शक्तिशिवमयावेतौ । सृष्टिस्थितिलयभेदौ त्रिधा विभक्तौ त्रिबीजरूपेण ॥ १२ ॥",
+  "scan_page": [
+   22
+  ],
+  "printed_page": "15",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines at the foot of the page."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 14,
+  "printed_number": "१३",
+  "kind": "verse",
+  "deva": "माता मानं मेयं बिन्दुत्रयं भिन्नबीजरूपाणि । धामत्रय-पीठत्रय-शक्तित्रयभेदभावितान्यपि च ॥ १३ ॥",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "17",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines at the head of the page; line 3 ends with a hyphen after an internal hyphen (धामत्रय-पीठत्रय-)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 15,
+  "printed_number": "१४",
+  "kind": "verse",
+  "deva": "तेषु क्रमेण लिङ्ग-त्रयं तद्वच्च मातृकात्रितयम् । इत्थं त्रितयपुरीया तुरीयपीठा च भेदिनी विद्या ॥ १४ ॥",
+  "scan_page": [
+   24
+  ],
+  "printed_page": "17",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines directly after verse 13 (a rule between). Line 1 ends with a hyphen (लिङ्ग-). त्रितयपुरीया printed as one word. Crop b_v14_l2l3."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 16,
+  "printed_number": "१५",
+  "kind": "verse",
+  "deva": "शब्द-स्पर्शौ रूपं रस-गन्धौ चेति भूतसूक्ष्माणि । व्यापकमाद्यं व्याप्यं तूत्तरमेव क्रमेण पञ्चदश ॥ १५ ॥",
+  "scan_page": [
+   25
+  ],
+  "printed_page": "18",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines. Internal hyphens printed in शब्द-स्पर्शौ and रस-गन्धौ; after the hyphen in शब्द-स्पर्शौ there is a slight gap, read as no space."
+  ],
+  "footnotes": []
  }
 ]
