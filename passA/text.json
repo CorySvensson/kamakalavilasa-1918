@@ -1,0 +1,95 @@
+[
+ {
+  "n": 1,
+  "printed_number": null,
+  "kind": "heading",
+  "deva": "अथ कामकलाविलासः श्रीमत्पुण्यानन्दाचार्यविरचितः ।",
+  "scan_page": [
+   9
+  ],
+  "printed_page": null,
+  "uncertain": [],
+  "notes": [
+   "Three printed lines: 'अथ' (small), 'कामकलाविलासः' (very large display type), 'श्रीमत्पुण्यानन्दाचार्यविरचितः ।' (small, between rules). Printed page 1 carries no page number.",
+   "Omitted above the heading: the invocation line 'ओं नमः शिवाय ...' over an ornamental rule; omitted below: the commentator's opening verse in small type (commentary)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 2,
+  "printed_number": "१",
+  "kind": "verse",
+  "deva": "सकलभुवनोदयस्थिति-लयमयलीलाविनोदनोद्युक्तः । अन्तर्लीनविमर्शः पातु महेशः प्रकाशमात्रतनुः ॥ १ ॥",
+  "scan_page": [
+   9
+  ],
+  "printed_page": null,
+  "uncertain": [
+   "प्रकाशमात्रतनुः: a small dot sits at headline level just right of the ā-stroke of मा (could be taken as मांत्र); read as a speck/broken type, not an anusvāra, since it is below the headline. Crop v01_matra.png."
+  ],
+  "notes": [
+   "Four printed lines, lines 2 and 4 indented; line 1 ends with a hyphen (स्थिति-)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 3,
+  "printed_number": "२",
+  "kind": "verse",
+  "deva": "सा जयति शक्तिराद्या निजसुखमयनित्यनिरुपमाकारा । भाविचराचरबीजं शिवरूपविमर्शनिर्मलादर्शः ॥ २ ॥",
+  "scan_page": [
+   11
+  ],
+  "printed_page": "३",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, 2 and 4 indented."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 4,
+  "printed_number": "३",
+  "kind": "verse",
+  "deva": "स्फुटशिवशक्तिसमागम-बीजाङ्कुररूपिणी पराशक्तिः । अणुतररूपानुत्तर-विमर्शलिपिलक्ष्यविग्रहा भाति ॥ ३ ॥",
+  "scan_page": [
+   12
+  ],
+  "printed_page": "४",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines; lines 1 and 3 end with hyphens."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 5,
+  "printed_number": "४",
+  "kind": "verse",
+  "deva": "परशिवरविकरनिकरे प्रतिफलति विमर्शदर्पणे विशदे । प्रतिरुचिरुचिरे कुड्ये चित्तमये निविशते महाबिन्दुः ॥ ४ ॥",
+  "scan_page": [
+   14
+  ],
+  "printed_page": "६",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, 2 and 4 indented."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 6,
+  "printed_number": "५",
+  "kind": "verse",
+  "deva": "चित्तमयोऽहंकारः सुव्यक्ताहार्णसमरसाकारः । शिवशक्तिमिथुनपिण्डः कवलीकृतभुवनमण्डलो जयति ॥ ५ ॥",
+  "scan_page": [
+   15
+  ],
+  "printed_page": "७",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, 2 and 4 indented; avagraha printed in चित्तमयोऽहंकारः."
+  ],
+  "footnotes": []
+ }
+]
