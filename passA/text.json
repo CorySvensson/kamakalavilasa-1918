@@ -748,5 +748,53 @@
    "Line 1 ends with a line-end hyphen (अहंकृति-); crop v44_ahamkrti.png. Crop v44_dvirada.png."
   ],
   "footnotes": []
+ },
+ {
+  "n": 48,
+  "printed_number": "४५",
+  "kind": "verse",
+  "deva": "भूतानीन्द्रियदशकं मनश्च देव्या विकारषोडशकम् । कामाकर्षिण्यादि-स्वरूपतः षोडशारमध्यास्ते ॥ ४५ ॥",
+  "scan_page": [
+   52
+  ],
+  "printed_page": "४६",
+  "uncertain": [],
+  "notes": [
+   "Line 3 ends with a line-end hyphen (कामाकर्षिण्यादि-). षोडशारमध्यास्ते: here the conjunct after म is the rounded half-ध form (ध्या), unlike the य्य of verses 17, 42, 46; crop v45_shodasha.png."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 49,
+  "printed_number": "४६",
+  "kind": "verse",
+  "deva": "मुद्रास्त्रिखण्डया सह संविन्मय्यः समुच्छ्रिताः सर्वाः । आदिमहीगृहवासा भासा बालार्ककान्तिभिः सदृशाः । ४६ ।",
+  "scan_page": [
+   52
+  ],
+  "printed_page": "४६",
+  "uncertain": [],
+  "notes": [
+   "sic: the verse number is enclosed in single daṇḍas ('।४६।') instead of the usual double daṇḍas; recorded as printed (crop v46_single_dandas.png).",
+   "संविन्मय्यः read with the य्य form (crop v46_samvin.png). Crop v46_mudra.png shows line 1."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 50,
+  "printed_number": "४७",
+  "kind": "verse",
+  "deva": "आधारनवकस्था नवचक्रत्वेन परिणतिं याताः । नवनाथशक्तयोऽपि च *मुद्राकारेण ताश्चक्रे ॥ ४७ ॥",
+  "scan_page": [
+   53
+  ],
+  "printed_page": "४७",
+  "uncertain": [],
+  "notes": [
+   "A footnote asterisk is printed before मुद्राकारेण at the start of line 4 (crop v47_footnote_marker_800dpi.png); kept in deva as '*' attached to the word. Crop v47_lines34.png."
+  ],
+  "footnotes": [
+   "Marker * (before मुद्राकारेण); footnote at the foot of scan p.53 (printed 47), two lines below a rule: '*मोचयन्ति ग्रहादिभ्यः पाशौघान्द्रावयन्ति च । मोचनं द्रावणं यस्मान्मुद्रास्ताः परिकीर्तिताः ॥' (in पाशौघान् the third syllable read as घा, alternative वा; crop fn_p53_footnote.png)."
+  ]
  }
 ]
