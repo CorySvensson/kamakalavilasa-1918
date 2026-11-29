@@ -546,5 +546,36 @@
    "Four printed lines at the foot of the page; line 3 ends with a hyphen."
   ],
   "footnotes": []
+ },
+ {
+  "n": 36,
+  "printed_number": "३३",
+  "kind": "verse",
+  "deva": "कादिभिरष्टभिरुपचित-मष्टदलाब्जं च वैखरीवर्गैः ॥ स्वरगणसमुदितमेतद् द्व्यष्टदलाम्भोरुहं च संचिन्त्यम् ॥ ३३ ॥",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "36",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines; line 1 ends with a hyphen. Line 3 ends with द् (virāma), followed by line 4 द्व्यष्ट...; joined with a space as the line break (no hyphen printed). Crops b_v33, b_v33_l3l4.",
+   "sic: the first half closes with a double daṇḍa (॥) where a single daṇḍa is usual; recorded as printed."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 37,
+  "printed_number": "३४",
+  "kind": "verse",
+  "deva": "बिन्दुत्रयमयतेज-स्त्रितयविकारं च तानि वृत्तानि । भूबिम्बत्रयमेतत् पश्यन्त्यादित्रिमातृविश्रान्ति ॥ ३४ ॥",
+  "scan_page": [
+   43
+  ],
+  "printed_page": "36-37",
+  "uncertain": [],
+  "notes": [
+   "Split across a page break with the second page missing from the main scan. First half (two lines ending with a daṇḍa) at the foot of printed p. 36 (scan 43, crop b_v34_p36). Second half (two lines with the number) at the head of printed p. 37, read from source/supplement_printed_p37.pdf (Amendment 1; crop b_v34_sup_p37). scan_page lists only the main-scan page; the supplement page has no number in scan.pdf. No commentary intervenes (the commentary on verse 34 follows on p. 37 and closes with ॥ ३४ ॥). Line 1 ends with a hyphen; line 3 ends with त् (virāma) and no hyphen."
+  ],
+  "footnotes": []
  }
 ]
