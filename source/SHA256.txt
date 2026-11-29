@@ -1,1 +1,2 @@
 a845a6d1af242f7ea1294bf36cfe25618c37f9db7166c3a22c5df7bd0a694418  source/scan.pdf
+659766a3a95f47d04efcba7f03a58905856a20f5fe270d2ee4054f8e186acf92  source/supplement_printed_p37.pdf
