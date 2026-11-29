@@ -91,5 +91,85 @@
    "Four printed lines, 2 and 4 indented; avagraha printed in चित्तमयोऽहंकारः."
   ],
   "footnotes": []
+ },
+ {
+  "n": 7,
+  "printed_number": "६",
+  "kind": "verse",
+  "deva": "सितशोणबिन्दुयुगलं विविक्तशिवशक्तिसंकुचत्प्रसरम् । वागर्थसृष्टिहेतुः परस्परानुप्रविष्टविस्पष्टम् ॥ ६ ॥",
+  "scan_page": [
+   16,
+   17
+  ],
+  "printed_page": "८-९",
+  "uncertain": [],
+  "notes": [
+   "Split across a page turn: first half (two lines, ending with daṇḍa) at the foot of scan p.16 (printed 8), second half (two lines with number) at the head of scan p.17 (printed 9); given as one record."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 8,
+  "printed_number": "७",
+  "kind": "verse",
+  "deva": "बिन्दुरहंकारात्मा रविरेतन्मिथुनसमरसाकारः । कामः कमनीयतया कला च दहनेन्दुविग्रहौ बिन्दू ॥ ७ ॥",
+  "scan_page": [
+   17
+  ],
+  "printed_page": "९",
+  "uncertain": [],
+  "notes": [
+   "Four printed lines, 2 and 4 indented."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 9,
+  "printed_number": "८",
+  "kind": "verse",
+  "deva": "इति कामकलाविद्या देवीचक्रक्रमात्मिका सेयम् । विदिता येन स मुक्तो भवति महात्रिपुरसुन्दरीरूपः ॥ ८ ॥",
+  "scan_page": [
+   20
+  ],
+  "printed_page": "१२",
+  "uncertain": [],
+  "notes": [
+   "Scan p.20 is a photograph of the open book showing printed pp. 12-13 as a two-page spread; a hand rests on the lower part of printed p.13 but does not cover the root verses. This verse is on the left page (printed 12)."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 10,
+  "printed_number": "९",
+  "kind": "verse",
+  "deva": "स्फुरितादरुणाद्बिन्दो-र्नादब्रह्माङ्कुरारवो व्यक्तः । तस्माद्गगन-समीरण-दहनोदक-भूमि-वर्णसंभूतिः ॥ ९ ॥",
+  "scan_page": [
+   20
+  ],
+  "printed_page": "१३",
+  "uncertain": [
+   "द्बिन्दो: lower member of the conjunct read as ब (inner diagonal visible), not व; crop v09_bindo_brahma.png.",
+   "ब्रह्मा: read ब (diagonal visible); crop v09_brahma.png."
+  ],
+  "notes": [
+   "Right page (printed 13) of the photographed spread on scan p.20.",
+   "Line 1 ends with a line-end hyphen (बिन्दो-); the hyphens inside गगन-समीरण- and दहनोदक-भूमि-वर्ण are printed as compound separators (गगन-समीरण- also falls at a line end) and are kept."
+  ],
+  "footnotes": []
+ },
+ {
+  "n": 11,
+  "printed_number": "१०",
+  "kind": "verse",
+  "deva": "अथ विशदादपि बिन्दो-र्गगनानिल-वह्नि-वारि-भूमिजनिः । एतत्पञ्चकविकृति जगदिदमण्वाद्यजाण्डपर्यन्तम् ॥ १० ॥",
+  "scan_page": [
+   21
+  ],
+  "printed_page": "१४",
+  "uncertain": [],
+  "notes": [
+   "Line 1 ends with a line-end hyphen (बिन्दो-); the hyphens in गगनानिल-वह्नि-वारि-भूमिजनिः are printed compound separators, kept."
+  ],
+  "footnotes": []
  }
 ]
