@@ -165,6 +165,9 @@
    "Line 1 ends with a line-end hyphen (बिन्दो-); the hyphens inside गगन-समीरण- and दहनोदक-भूमि-वर्ण are printed as compound separators (गगन-समीरण- also falls at a line end) and are kept."
   ],
   "footnotes": [],
+  "settled": [
+   "d001"
+  ],
   "source_unit_A": 10
  },
  {
@@ -321,6 +324,9 @@
    "established d002: B -> स्वर-व्यञ्जन-बिन्दुत्रय-समंष्टिभेदैर्विभाविताकारा; scan p.27-28, verse 18: an anusvāra dot is printed over म (समंष्टि), sic (expected समष्टि); pass A had normalised it"
   ],
   "footnotes": [],
+  "settled": [
+   "d002"
+  ],
   "source_unit_A": 19
  },
  {
@@ -455,6 +461,9 @@
    "First of three lacunose root-verse pieces printed before the large-type line numbered २६ (records 27-29)."
   ],
   "footnotes": [],
+  "settled": [
+   "d003"
+  ],
   "source_unit_A": 27
  },
  {
@@ -850,6 +859,9 @@
   "footnotes": [
    "Marker * (before मुद्राकारेण); footnote at the foot of scan p.53 (printed 47), two lines below a rule: '*मोचयन्ति ग्रहादिभ्यः पाशौघान्द्रावयन्ति च । मोचनं द्रावणं यस्मान्मुद्रास्ताः परिकीर्तिताः ॥' (in पाशौघान् the third syllable read as घा, alternative वा; crop fn_p53_footnote.png)."
   ],
+  "settled": [
+   "d004"
+  ],
   "source_unit_A": 50
  },
  {
@@ -938,6 +950,9 @@
    "established d005: B -> मित्रेश-मुख्यान्स्वांशाञ्जेष्ठमध्यमालाख्यान्; scan p.59, verse 52: the print has ञ्जे with no य-stroke (स्वांशाञ्जेष्ठ-), sic (expected -ञ्ज्येष्ठ-); pass A had normalised it"
   ],
   "footnotes": [],
+  "settled": [
+   "d005"
+  ],
   "source_unit_A": 55
  },
  {
