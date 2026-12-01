@@ -1,4 +1,4 @@
-# Kāmakalāvilāsa of Puṇyānanda: the root verses of the 1918 Kashmir Series print, transcribed clean-room, with every step open to checking
+# Kāmakalāvilāsa of Puṇyānanda: the root verses of the 1918 Kashmir Series print, transcribed letter by letter from the page images
 
 **Version 0.9: public review draft.** Corrections are welcome (see "Report a correction" below). Version 1.0 follows an independent human proofreading.
 
@@ -7,9 +7,9 @@
 **By:** Cory Svensson, computer engineer and independent researcher. Contact: C.J.Svensson@proton.me. ORCID: https://orcid.org/0009-0007-1628-6065.
 
 ## What this is
-A letter-by-letter transcription of the root verses (kārikās) of the Kāmakalāvilāsa of Puṇyānanda, as printed in large type between the commentary in Kashmir Series of Texts and Studies XII (Bombay 1918), edited with notes by Mukunda Rāma Shāstrī (died 1921). The print is in the public domain. The commentary and the editor's matter are not transcribed.
+A letter-by-letter transcription of the root verses (kārikās) of the Kāmakalāvilāsa of Puṇyānanda, as printed in large type between the commentary in Kashmir Series of Texts and Studies XII (Srinagar, printed at Bombay, 1918), edited with notes by Mukunda Rāma Shāstrī (died 1921). The print is in the public domain. The commentary and the editor's matter are not transcribed.
 
-It records what is PRINTED: misprints are kept and marked *sic* in the notes with the expected form; the rows of printer's dots that mark lost text before verse 26 are kept as printed. It is not a translation and not a critical edition.
+It records what is printed: misprints are kept and marked *sic* in the notes with the expected form; the rows of printer's dots that mark lost text before verse 26 are kept as printed. It is not a translation and not a critical edition.
 
 The git history of this repository is part of the evidence: every transcription step was committed as it was made (rules in `PROTOCOL.md`, fixed before the first transcription commit; one amendment, dated and explained).
 
@@ -25,7 +25,7 @@ The git history of this repository is part of the evidence: every transcription 
 2. Look up the unit in `established/text.json`; open the scan page given in `scan_page` and read it against our text.
 3. To rebuild from the two passes, run from the repository root, in order: `python3 compare/diff_passes.py`, `python3 compare/tools/establish.py`, `python3 compare/tools/export_text.py`.
 
-## Limits, stated plainly
+## Limits
 - Both passes were made by the same AI system (Claude, an Anthropic model), run as two separate sessions without access to each other's output, under the author's direction. Independence is procedural: an outside human proofreader is the condition for version 1.0.
 - The comparison found two places where one pass had written the expected word instead of the printed one (verse 18 समंष्टि, verse 52 -ञ्जेष्ठ-). They are kept as printed, with crops.
 - The page with the second half of verse 34 comes from a different scan of the same printing (black-and-white, heavier strokes); nothing in the verse is lost.
